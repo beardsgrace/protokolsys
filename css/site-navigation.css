@@ -1,0 +1,15 @@
+.px-site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  min-width: 0;
+  overflow: visible;
+}
+.px-site-nav a {
+  white-space: nowrap;
+}
+.px-site-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
