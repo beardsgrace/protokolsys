@@ -113,6 +113,17 @@
     @media (max-width:1100px){.top-tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media (max-width:760px){.header-inner{gap:8px;padding:8px 10px}.brand-mark{width:32px;height:32px;font-size:21px}.brand-name{font-size:18px;letter-spacing:.12em}.status{display:none}main{padding:10px}.top-tools,.info-grid,.pathway{grid-template-columns:1fr}.tool-card{min-height:96px;padding:14px}.axon-feature-strip{height:160px;margin-bottom:10px;display:flex;align-items:center;justify-content:center}.axon-strip-art{width:100%;height:auto;aspect-ratio:1024/199;flex:0 0 auto}.axon-strip-img{height:auto}.axon-profile-link{inset:0;width:auto;height:auto;min-height:0;z-index:4}.axon-visit-link{top:55%;left:72%;width:26%;height:44px;z-index:6}.vendor-rail{grid-template-columns:1fr}.vendor-card{grid-template-rows:150px auto}.vendor-card:before{height:150px}.vendor-card img{height:150px}.hero{min-height:360px;padding:30px 14px}.hero-title{font-size:clamp(58px,18vw,92px)}.hero-subtitle{font-size:16px}.pathway .button{width:100%}.vendor-actions{grid-template-columns:1fr}.tab{font-size:10px;padding:8px}.modal{padding:8px}.checks label{width:100%}}
     @media (max-width:760px){.ulta-labs-card{height:345px}}
+
+    .hero {min-height:clamp(330px, 36vw, 500px)}
+    .hero-title {font-size:clamp(52px, 9vw, 118px);line-height:.95}
+    .hero-subtitle, .info-grid p {color:var(--text)}
+    .research-tools, #research-pathway, #vendors, #trust-index {scroll-margin-top:125px}
+    .pathway-links {display:grid;gap:12px;margin-top:12px}
+    .pathway-links p {margin-top:4px}
+    .vendor-offers summary {cursor:pointer;color:var(--hi);font-weight:700}
+    .vendor-offers .vendor-layout {margin-top:16px}
+    @media (max-width:760px) {.tabs {flex-wrap:wrap;overflow:visible}}
+    @media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
   </style>
   <link rel="stylesheet" href="/css/affiliate-conversions.css" />
   <script src="/js/affiliate-conversions.js" defer></script>
@@ -166,7 +177,10 @@
     <div class="header-inner">
       <a class="brand" href="/" aria-label="PROTOKOL X home"><span class="brand-mark">X</span><span class="brand-name">PROTOKOL <span>X</span></span></a>
       <nav class="tabs" aria-label="Primary navigation">
-        <a class="tab" href="/">Home</a><a class="tab" href="#vendors">Vendors</a><a class="tab" href="https://protokolx-tracker2.netlify.app/" target="_blank" rel="noopener">Tracker</a><a class="tab" href="/trust-index.html">Trust Index</a><a class="tab" href="/systems.html">Systems</a><a class="tab" href="/calculator.html">Calculator</a><a class="tab" href="/supplies.html">Supplies</a><a class="tab" href="/education.html">Education</a><a class="tab" href="/blog/">Blog</a><a class="tab" href="/about.html">About</a><a class="tab" href="/legal.html">Legal</a>
+        <a class="tab" href="/vendors/">Vendors</a>
+        <a class="tab" href="/trust-index.html">Trust Index</a>
+        <a class="tab" href="#research-pathway">Research Pathway</a>
+        <a class="tab" href="#research-tools">Research Tools</a>
       </nav>
       <div class="status">Deals Live</div>
     </div>
@@ -174,13 +188,44 @@
   <div class="country-note" role="note"><span class="country-flag" aria-hidden="true"></span> U.S.-based resource. International visitors should verify local laws, availability, and medical guidance.</div>
 
   <main>
-    <section class="top-tools" aria-label="Featured PROTOKOL X tools">
+    <section class="hero" aria-labelledby="home-title">
+      <div>
+        <div class="hero-kicker">Assess · Decide · Act</div>
+        <h1 class="hero-title" id="home-title">Verify then <span>Trust.</span></h1>
+        <p class="hero-subtitle">Compare vendor documentation, see how PROTOKOL X evaluates evidence, and find tools for your research records.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="/vendors/">Browse Vendors</a>
+          <a class="button" href="#research-tools">Open Research Tools</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section info-grid" aria-label="Vendor research starting points">
+      <div class="info-card" id="trust-index"><h2>Vendor Trust Index</h2><p>See how public COA access, testing, batch verification, and other evidence contribute to each score.</p><p><a href="/trust-index.html#methodology">Read the methodology</a></p></div>
+      <div class="info-card" id="research-pathway">
+        <h2>Research Pathway</h2>
+        <p>Choose what you want to verify.</p>
+        <div class="pathway-links">
+          <div><a class="button" href="/vendors/#evidence">Batch records</a><p>Compare published scores for COA availability and batch verification.</p></div>
+          <div><a class="button" href="/vendors/#evidence">Testing lab</a><p>Compare published testing-depth scores, then open a vendor brief to see the supporting documentation.</p></div>
+          <div><a class="button" href="/trust-index.html#methodology">Learn the criteria</a><p>See what the Trust Index measures and how each category is weighted.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="research-tools" id="research-tools" aria-labelledby="tools-title">
+      <h2 id="tools-title">Research Tools</h2>
+      <div class="top-tools">
       <a class="tool-card" href="/pillars/"><span><strong>Peptide Pillars</strong><br />Explore the peptide education map and terminology hub.</span><b>Open</b></a>
       <a class="tool-card" href="/calculator.html"><span><strong>Peptide Calculator</strong><br />Use the visual syringe calculator for research math and unit planning.</span><b>Launch</b></a>
       <a class="tool-card" href="https://protokolx-tracker2.netlify.app/" target="_blank" rel="noopener"><span><strong>Protocol Tracker</strong><br />Log protocols, dose frequency, monthly metrics, supplies, labs, and JSON backups from your phone.</span><b>Launch</b></a>
       <a class="tool-card" href="/tools/nutrition-calculator/"><span><strong>Nutrition Calculator</strong><br />Estimate calorie, protein, and macro targets based on your current mission.</span><b>Open Calculator</b></a>
+      </div>
     </section>
 
+    <details class="content-section vendor-offers" id="vendors">
+      <summary>Featured vendor offers and partner resources</summary>
+      <p><a href="/vendors/">Compare all vendor profiles and evidence</a></p>
     <section data-px-vendor="axon" data-px-placement="featured_strip" data-px-offer="coupon" class="axon-feature-strip" aria-label="AXON Peptide verification-forward vendor profile">
       <div class="axon-strip-art">
         <img src="assets/vendors/axon-feature-strip.png" alt="AXON Peptide — Physician-Led Research Vendor Built on Transparency" class="axon-strip-img" />
@@ -190,17 +235,14 @@
       <div class="px-strip-offer"><div class="px-offer" data-px-vendor="axon" data-px-placement="featured_strip" data-px-offer="coupon"><p>20% code savings; confirm at checkout.</p><div class="px-code-row"><code>AXONMB</code><button type="button" class="px-copy" data-px-copy="AXONMB" aria-label="Copy AXON code">Copy Code</button></div><p class="px-copy-status" role="status" aria-live="polite"></p></div><a class="mini-button profile" href="/vendors/axon.html">View Profile</a><a class="mini-button px-visit" href="https://axonpeptide.com/?ref=SMPGF6HB" target="_blank" rel="noopener noreferrer sponsored">Visit Vendor</a></div>
     </section>
 
-    <section class="vendor-layout" id="vendors" aria-label="Featured vendor profiles">
+    <section class="vendor-layout" aria-label="Featured vendor profiles">
       <div class="vendor-rail">
-        <article data-px-vendor="ion" data-px-placement="homepage_card" data-px-offer="referral" class="vendor-card ion-card" style="--accent:#4aa8ff"><img src="assets/vendors/ion-banner.png" alt="ION Peptide" /><div class="vendor-body"><div class="rank-line"><span>Rank 1</span><span>Tier 1</span></div><h2 class="vendor-name">ION Peptide</h2><p class="vendor-note">Primary PROTOKOL X value profile with the strongest discount path.</p><div class="px-offer" data-px-vendor="ion" data-px-placement="homepage_card" data-px-offer="referral"><p>17% referral savings; confirm at checkout.</p></div><div class="vendor-actions"><a class="mini-button profile" href="/vendors/ion-peptide-discount.html">View Profile</a><a class="mini-button" href="https://ionpeptide.com/?ref=mikeyb7189" target="_blank" rel="noopener sponsored">Activate Referral Savings</a></div></div></article>
-        <article data-px-vendor="swisschems" data-px-placement="homepage_card" data-px-offer="coupon" class="vendor-card swiss-card" style="--accent:#e73333"><img src="assets/vendors/swisschems-card.png" alt="SwissChems" /><div class="vendor-body"><div class="rank-line"><span>Rank 2</span><span>Tier 1</span></div><h2 class="vendor-name">SwissChems</h2><p class="vendor-note">Institutional catalog, high trust signals, and broad compound coverage.</p><div class="px-offer" data-px-vendor="swisschems" data-px-placement="homepage_card" data-px-offer="coupon"><p>10% referral savings when available.</p><div class="px-code-row"><code>SWISSMB</code><button type="button" class="px-copy" data-px-copy="SWISSMB" aria-label="Copy SwissChems code">Copy Code</button></div><p class="px-copy-status" role="status" aria-live="polite"></p></div><div class="vendor-actions"><a class="mini-button profile" href="/vendors/swisschems-vendor-profile.html">View Profile</a><a class="mini-button" href="https://swisschems.is/" target="_blank" rel="noopener sponsored">Visit Vendor</a></div></div></article>
-        <article data-px-vendor="petratide" data-px-placement="homepage_card" data-px-offer="coupon" class="vendor-card petratide-card" style="--accent:#9a50ff"><img src="assets/vendors/petratide-science-card.png" alt="Petratide Science" /><div class="vendor-body"><div class="rank-line"><span>Rank 3</span><span>Tier 2</span></div><h2 class="vendor-name">Petratide Science</h2><p class="vendor-note">Aggressive value and transparency with strong COA-to-catalog coverage.</p><div class="px-offer" data-px-vendor="petratide" data-px-placement="homepage_card" data-px-offer="coupon"><p>10% referral savings when available.</p><div class="px-code-row"><code>mikeyb7189</code><button type="button" class="px-copy" data-px-copy="mikeyb7189" aria-label="Copy Petratide Science code">Copy Code</button></div><p class="px-copy-status" role="status" aria-live="polite"></p></div><div class="vendor-actions"><a class="mini-button profile" href="/vendors/petratide-science-vendor-profile.html">View Profile</a><a class="mini-button" href="https://petratidescience.com/?ref=mikeyb7189" target="_blank" rel="noopener sponsored">Visit Vendor</a></div></div></article>
+        <article data-px-vendor="ion" data-px-placement="homepage_card" data-px-offer="referral" class="vendor-card ion-card" style="--accent:#4aa8ff"><img src="assets/vendors/ion-banner.png" alt="ION Peptide" /><div class="vendor-body"><h2 class="vendor-name">ION Peptide</h2><p class="vendor-note">Primary PROTOKOL X value profile with the strongest discount path.</p><div class="px-offer" data-px-vendor="ion" data-px-placement="homepage_card" data-px-offer="referral"><p>17% referral savings; confirm at checkout.</p></div><div class="vendor-actions"><a class="mini-button profile" href="/vendors/ion-peptide-discount.html">View Profile</a><a class="mini-button" href="https://ionpeptide.com/?ref=mikeyb7189" target="_blank" rel="noopener sponsored">Activate Referral Savings</a></div></div></article>
+        <article data-px-vendor="swisschems" data-px-placement="homepage_card" data-px-offer="coupon" class="vendor-card swiss-card" style="--accent:#e73333"><img src="assets/vendors/swisschems-card.png" alt="SwissChems" /><div class="vendor-body"><h2 class="vendor-name">SwissChems</h2><p class="vendor-note">Institutional catalog, high trust signals, and broad compound coverage.</p><div class="px-offer" data-px-vendor="swisschems" data-px-placement="homepage_card" data-px-offer="coupon"><p>10% referral savings when available.</p><div class="px-code-row"><code>SWISSMB</code><button type="button" class="px-copy" data-px-copy="SWISSMB" aria-label="Copy SwissChems code">Copy Code</button></div><p class="px-copy-status" role="status" aria-live="polite"></p></div><div class="vendor-actions"><a class="mini-button profile" href="/vendors/swisschems-vendor-profile.html">View Profile</a><a class="mini-button" href="https://swisschems.is/" target="_blank" rel="noopener sponsored">Visit Vendor</a></div></div></article>
+        <article data-px-vendor="petratide" data-px-placement="homepage_card" data-px-offer="coupon" class="vendor-card petratide-card" style="--accent:#9a50ff"><img src="assets/vendors/petratide-science-card.png" alt="Petratide Science" /><div class="vendor-body"><h2 class="vendor-name">Petratide Science</h2><p class="vendor-note">Aggressive value and transparency with strong COA-to-catalog coverage.</p><div class="px-offer" data-px-vendor="petratide" data-px-placement="homepage_card" data-px-offer="coupon"><p>10% referral savings when available.</p><div class="px-code-row"><code>mikeyb7189</code><button type="button" class="px-copy" data-px-copy="mikeyb7189" aria-label="Copy Petratide Science code">Copy Code</button></div><p class="px-copy-status" role="status" aria-live="polite"></p></div><div class="vendor-actions"><a class="mini-button profile" href="/vendors/petratide-science-vendor-profile.html">View Profile</a><a class="mini-button" href="https://petratidescience.com/?ref=mikeyb7189" target="_blank" rel="noopener sponsored">Visit Vendor</a></div></div></article>
       </div>
 
       <div class="center-stack">
-        <section class="hero" aria-label="PROTOKOL X overview">
-          <div><div class="hero-kicker">Peptide & Wellness Savings</div><h1 class="hero-title">PROTOKOL <span>X</span></h1><p class="hero-subtitle">Vetted vendor profiles, real discount paths, lab supply links, and research tools, organized into one mobile-first command center.</p><div class="hero-actions"><a class="button primary" href="https://protokolx-tracker2.netlify.app/" target="_blank" rel="noopener">Launch Tracker</a><button class="button" type="button" data-open-finder>Research Pathway</button></div></div>
-        </section>
         <a class="briefs-panel ulta-labs-card" href="https://www.ultalabtests.com/partners/pxulta" target="_blank" rel="noopener noreferrer sponsored" aria-label="Visit Ulta Lab Tests through the Protokol X affiliate partner link">
           <img src="assets/promos/ulta-labs-card.png" alt="Ulta Lab Tests — affordable online lab testing and secure results." />
           <span class="ulta-labs-disclosure">Affiliate</span>
@@ -208,34 +250,30 @@
       </div>
 
       <div class="vendor-rail">
-        <article data-px-vendor="peptipura" data-px-placement="homepage_card" data-px-offer="none" class="vendor-card peptipura-card" style="--accent:#f0a548"><img src="assets/vendors/peptipura-card.png" alt="Peptipura" /><div class="vendor-body"><div class="rank-line"><span>Rank 4</span><span>Tier 2</span></div><h2 class="vendor-name">Peptipura</h2><p class="vendor-note">Community-oriented vendor with quality-first positioning and good growth potential.</p><div class="px-offer" data-px-vendor="peptipura" data-px-placement="homepage_card" data-px-offer="none"><p>See profile for current vendor details.</p></div><div class="vendor-actions"><a class="mini-button profile" href="/vendors/peptipura-vendor-profile.html">View Profile</a><a class="mini-button" href="https://peptipura.net" target="_blank" rel="noopener sponsored">Visit Vendor</a></div></div></article>
-        <article data-px-vendor="ramp" data-px-placement="homepage_card" data-px-offer="coupon" class="vendor-card ramp-card" style="--accent:#8bcf2f"><img src="assets/vendors/ramp-banner.png" alt="Ramp Peptides" /><div class="vendor-body"><div class="rank-line"><span>Rank 5</span><span>Tier 2</span></div><h2 class="vendor-name">Ramp Peptides</h2><p class="vendor-note">Beginner-friendly education and GLP-focused accessibility.</p><div class="px-offer" data-px-vendor="ramp" data-px-placement="homepage_card" data-px-offer="coupon"><p>10% savings when available; confirm at checkout.</p><div class="px-code-row"><code>mikeyb7189</code><button type="button" class="px-copy" data-px-copy="mikeyb7189" aria-label="Copy Ramp Peptides code">Copy Code</button></div><p class="px-copy-status" role="status" aria-live="polite"></p></div><div class="vendor-actions"><a class="mini-button profile" href="/vendors/ramp-peptides-vendor-profile.html">View Profile</a><a class="mini-button" href="https://ramppeptides.com/?ref=mikeyb7189" target="_blank" rel="noopener sponsored">Visit Vendor</a></div></div></article>
+        <article data-px-vendor="peptipura" data-px-placement="homepage_card" data-px-offer="none" class="vendor-card peptipura-card" style="--accent:#f0a548"><img src="assets/vendors/peptipura-card.png" alt="Peptipura" /><div class="vendor-body"><h2 class="vendor-name">Peptipura</h2><p class="vendor-note">Community-oriented vendor with quality-first positioning and good growth potential.</p><div class="px-offer" data-px-vendor="peptipura" data-px-placement="homepage_card" data-px-offer="none"><p>See profile for current vendor details.</p></div><div class="vendor-actions"><a class="mini-button profile" href="/vendors/peptipura-vendor-profile.html">View Profile</a><a class="mini-button" href="https://peptipura.net" target="_blank" rel="noopener sponsored">Visit Vendor</a></div></div></article>
+        <article data-px-vendor="ramp" data-px-placement="homepage_card" data-px-offer="coupon" class="vendor-card ramp-card" style="--accent:#8bcf2f"><img src="assets/vendors/ramp-banner.png" alt="Ramp Peptides" /><div class="vendor-body"><h2 class="vendor-name">Ramp Peptides</h2><p class="vendor-note">Beginner-friendly education and GLP-focused accessibility.</p><div class="px-offer" data-px-vendor="ramp" data-px-placement="homepage_card" data-px-offer="coupon"><p>10% savings when available; confirm at checkout.</p><div class="px-code-row"><code>mikeyb7189</code><button type="button" class="px-copy" data-px-copy="mikeyb7189" aria-label="Copy Ramp Peptides code">Copy Code</button></div><p class="px-copy-status" role="status" aria-live="polite"></p></div><div class="vendor-actions"><a class="mini-button profile" href="/vendors/ramp-peptides-vendor-profile.html">View Profile</a><a class="mini-button" href="https://ramppeptides.com/?ref=mikeyb7189" target="_blank" rel="noopener sponsored">Visit Vendor</a></div></div></article>
       </div>
     </section>
 
-    <section class="content-section info-grid" id="trust-index"><div class="info-card"><h2>Vendor Trust Index</h2><p>PROTOKOL X ranks vendors using observable signals: transparency, COA access, testing emphasis, catalog quality, presentation, value, and reliability.</p><p><a class="button gold" href="/trust-index.html">Open Trust Index</a></p></div><div class="info-card"><h2>Peptide Discounts</h2><ul><li>Current referral paths and promo notes from featured vendors.</li><li>Separate profile pages for vendor context, not generic coupon walls.</li><li>Final pricing and terms should always be confirmed at checkout.</li></ul></div></section>
+    </details>
+
     <section class="content-section info-grid" aria-label="Resource pages"><div class="info-card"><h2>Supplies / Tools</h2><p>Lab supply planning, calculator tools, storage notes, and support resources now live on their own page.</p><p><a class="button gold" href="/supplies.html">Open Supplies</a></p></div><div class="info-card"><h2>Education</h2><p>Peptide terminology, research-use language, vendor comparison notes, and learning resources now live on their own page.</p><p><a class="button gold" href="/education.html">Open Education</a></p></div></section>
     <div class="content-section"><p><strong>Affiliate disclosure:</strong> PROTOKOL X may earn commissions from qualifying purchases through affiliate links. Vendor offers, codes, payment terms, shipping, availability, and documentation can change. PROTOKOL X does not provide medical advice, dosing guidance, treatment instructions, disease claims, or product outcome guarantees.</p></div>
   </main>
 
-  <div class="modal" id="researchPathwayModal" role="dialog" aria-modal="true" aria-labelledby="pathwayTitle">
-    <div class="modal-panel">
-      <div class="modal-head"><div><div class="section-kicker">PROTOKOL X System</div><h2 id="pathwayTitle">Research Pathway</h2></div><button class="close-button" type="button" data-close-finder aria-label="Close Research Pathway">x</button></div>
-      <div class="finder-grid">
-        <div class="finder-step"><h3>1. Select Your Mission</h3><div class="checks"><label><input type="checkbox" value="performance"> Performance</label><label><input type="checkbox" value="recovery"> Recovery</label><label><input type="checkbox" value="focus"> Focus</label><label><input type="checkbox" value="longevity"> Longevity</label><label><input type="checkbox" value="weight"> Weight Management</label><label><input type="checkbox" value="wellness"> General Wellness</label></div></div>
-        <div class="finder-step"><h3>2. What Matters Most?</h3><div class="checks"><label><input type="checkbox" value="trust"> Trust / Transparency</label><label><input type="checkbox" value="coa"> COA Availability</label><label><input type="checkbox" value="pricing"> Best Pricing</label><label><input type="checkbox" value="premium"> Premium Experience</label><label><input type="checkbox" value="catalog"> Large Catalog</label><label><input type="checkbox" value="beginner"> Beginner Friendly</label></div></div>
-        <div class="finder-step"><h3>3. Your Style</h3><div class="checks"><label><input type="checkbox" value="budget"> Budget Conscious</label><label><input type="checkbox" value="advanced"> Advanced / Biohacker</label><label><input type="checkbox" value="curated"> Simple & Curated</label><label><input type="checkbox" value="research-heavy"> Research Heavy</label></div></div>
-        <div class="finder-result" id="finderResult"><p class="result-name">ION Peptide</p><p>Default match: primary PROTOKOL X value profile with strong savings and Tier 1 trust signals. Select priorities above to refine the pathway.</p><p><a class="button gold" href="/vendors/ion-peptide-discount.html">View Match</a></p></div>
-      </div>
-    </div>
-  </div>
-
-  <footer>PROTOKOL X - Building a higher standard in research navigation - Updated November 13, 2026</footer>
+  <footer aria-label="Site resources">
+    <a href="/systems.html">Systems</a> · <a href="/supplies.html">Supplies</a> ·
+    <a href="/education.html">Education</a> · <a href="/blog/">Blog</a> ·
+    <a href="/about.html">About</a> · <a href="/legal.html">Legal</a>
+  </footer>
   <script>
-    const modal=document.getElementById('researchPathwayModal'),result=document.getElementById('finderResult'),openers=document.querySelectorAll('[data-open-finder]'),closer=document.querySelector('[data-close-finder]'),checks=document.querySelectorAll('.checks input');
-    const matches={ion:['ION Peptide','/vendors/ion-peptide-discount.html','Best fit when savings, Tier 1 trust, curated presentation, and primary PROTOKOL X value matter most.'],swiss:['SwissChems','/vendors/swisschems-vendor-profile.html','Best fit for advanced users who want a larger institutional catalog, nootropics, and broad research-compound coverage.'],petratide:['Petratide Science','/vendors/petratide-science-vendor-profile.html','Best fit for budget-conscious users who still want strong COA coverage and a value/transparency profile.'],peptipura:['Peptipura','/vendors/peptipura-vendor-profile.html','Best fit for users who prefer an approachable, community-oriented, quality-first vendor feel.'],ramp:['Ramp Peptides','/vendors/ramp-peptides-vendor-profile.html','Best fit for newer researchers, GLP-focused exploration, education/support, and beginner-friendly accessibility.']};
-    function openModal(){modal.setAttribute('open','');document.body.style.overflow='hidden'}function closeModal(){modal.removeAttribute('open');document.body.style.overflow=''}function updateResult(){const v=Array.from(checks).filter(c=>c.checked).map(c=>c.value);let k='ion';if(v.includes('catalog')||v.includes('advanced')||v.includes('research-heavy'))k='swiss';if(v.includes('pricing')||v.includes('budget'))k='petratide';if(v.includes('beginner'))k='ramp';if(v.includes('wellness')&&v.includes('curated'))k='peptipura';if(v.includes('trust')||v.includes('premium')||v.includes('coa'))k=v.includes('catalog')?'swiss':'ion';if(v.includes('weight')&&v.includes('budget'))k='petratide';const m=matches[k];result.innerHTML='<p class="result-name">'+m[0]+'</p><p>'+m[2]+'</p><p><a class="button gold" href="'+m[1]+'">View Match</a></p>'}
-    openers.forEach(b=>b.addEventListener('click',openModal));closer.addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.hasAttribute('open'))closeModal()});checks.forEach(c=>c.addEventListener('change',updateResult));
+    const offers = document.getElementById('vendors');
+    function openLinkedOffers() {
+      if (location.hash === '#vendors') offers.open = true;
+    }
+    openLinkedOffers();
+    window.addEventListener('hashchange', openLinkedOffers);
+
   </script>
   <dialog class="modal-panel deal-notice" id="peptideTestDeal" aria-labelledby="peptideTestDealTitle" aria-describedby="peptideTestDealWindow">
     <header>

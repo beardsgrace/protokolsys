@@ -544,6 +544,14 @@
         min-height: auto;
       }
     }
+
+    #evidence {margin:0 0 28px}
+    .evidence-scroll {overflow-x:auto}
+    .evidence-scroll:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+    .evidence-table {border-collapse:collapse;width:100%;min-width:600px;text-align:left}
+    .evidence-table caption {text-align:left;font-weight:700;margin-bottom:8px}
+    .evidence-table th,.evidence-table td {padding:10px;border:1px solid currentColor;vertical-align:top}
+    .verification-date {margin:0}
   </style>
   <meta property="og:url" content="https://www.protokolx.com/vendors/" />
   <meta property="og:site_name" content="PROTOKOL X" />
@@ -558,18 +566,18 @@
 <body>
   <main class="page">
     <nav class="topbar" aria-label="Vendor index navigation">
-      <a class="brand" href="index.html" aria-label="Protokol X Vendor Intelligence Index">Protokol X // Vendor Intelligence</a>
+      <a class="brand" href="/">PROTOKOL X Home</a>
       <span>Research Use Only // Clarity Over Noise // Updated November 2026</span>
     </nav>
 
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-panel">
         <div class="kicker">Vendor Brief Library / Trust Index</div>
-        <h1 id="page-title">Evidence before conclusions.</h1>
-        <p class="hero-copy">A Protokol X intelligence index for research vendor briefs. Each profile is ranked by documentation architecture, verification quality, transparency, support signal, and operational consistency.</p>
+        <h1 id="page-title">Compare vendor evidence.</h1>
+        <p class="hero-copy">Compare how PROTOKOL X scores public COA availability, third-party testing depth, and batch verification. Each vendor links to a profile and the intelligence brief behind its assessment.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#briefs">Review Vendor Briefs</a>
-          <a class="button" href="#method">Read Evidence Boundary</a>
+          <a class="button primary" href="#evidence">Compare evidence</a>
+          <a class="button" href="/trust-index.html#methodology">Read Trust Index methodology</a>
         </div>
       </div>
 
@@ -585,6 +593,27 @@
       <span>Architecture Before Conclusions</span>
       <span>Questions Before Answers</span>
     </div>
+
+    <section id="evidence" aria-labelledby="evidence-title">
+      <div class="section-head">
+        <h2 id="evidence-title">Evidence comparison</h2>
+        <p>Category scores reflect the published PROTOKOL X assessments. The linked briefs explain what evidence was available and where the record has gaps. Dates are shown when the profile publishes a verification date.</p>
+      </div>
+      <div class="evidence-scroll" role="region" aria-label="Vendor evidence comparison table" tabindex="0">
+        <table class="evidence-table">
+          <caption>Published Trust Index category scores out of 10</caption>
+          <thead><tr><th scope="col">Vendor</th><th scope="col">Public COA availability</th><th scope="col">Third-party testing depth</th><th scope="col">Batch verification</th><th scope="col">Last Verified</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="ion-peptide-discount.html">ION Peptide</a></th><td>9.4</td><td>9.5</td><td>9.2</td><td>Date not published</td></tr>
+            <tr><th scope="row"><a href="axon-vendor-profile.html">AXON Peptide</a></th><td>9.2</td><td>9.3</td><td>9.3</td><td><time datetime="2026-05">May 2026</time></td></tr>
+            <tr><th scope="row"><a href="swisschems-vendor-profile.html">SwissChems</a></th><td>8.2</td><td>8.8</td><td>8.5</td><td>Date not published</td></tr>
+            <tr><th scope="row"><a href="peptipura-vendor-profile.html">Peptipura</a></th><td>8.5</td><td>8.0</td><td>8.0</td><td>Date not published</td></tr>
+            <tr><th scope="row"><a href="petratide-science-vendor-profile.html">Petratide Science</a></th><td>8.5</td><td>7.5</td><td>8.0</td><td>Date not published</td></tr>
+            <tr><th scope="row"><a href="ramp-peptides-vendor-profile.html">Ramp Peptides</a></th><td>6.8</td><td>6.5</td><td>6.5</td><td>Date not published</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
     <section id="briefs" aria-labelledby="briefs-title">
       <div class="section-head">
@@ -608,6 +637,8 @@
           <div class="tag-row">
             <span>Trust Score 9.2</span><span>Rank 1</span><span>Raw Data Transparency</span>
           </div>
+          <p class="verification-date"><strong>Last Verified</strong> Date not published</p>
+          <a class="brief-link" href="ion-peptide-discount.html">View ION Peptide profile</a>
           <a class="brief-link" href="ion-peptide-intelligence-brief-v2.html" aria-label="Open ION Brief">Open ION Brief</a>
         </article>
         <article class="brief-card" data-tier="Tier 1" data-rank="02">
@@ -625,8 +656,9 @@
           <div class="tag-row">
             <span>Trust Score 9.0</span><span>Rank 2</span><span>AxonVerified</span>
           </div>
+          <p class="verification-date"><strong>Last Verified</strong> <time datetime="2026-05">May 2026</time></p>
+          <a class="brief-link" href="axon-vendor-profile.html">View AXON Peptide profile</a>
           <a class="brief-link" href="axon-peptide-intelligence-brief-v2.html" aria-label="Open AXON Brief">Open AXON Brief</a>
-          <a class="brief-link" href="/vendors/axon-vendor-profile.html">Open AXON vendor profile</a>
           <a class="brief-link" href="/axon/">Open AXON research portal</a>
         </article>
         <article class="brief-card" data-tier="Tier 1" data-rank="03">
@@ -695,6 +727,8 @@
           <div class="tag-row">
             <span>Trust Score 7.2</span><span>Rank 6</span><span>Timeline Clarified</span>
           </div>
+          <p class="verification-date"><strong>Last Verified</strong> Date not published</p>
+          <a class="brief-link" href="swisschems-vendor-profile.html">View SwissChems profile</a>
           <a class="brief-link" href="ramp-peptides-intelligence-brief-v2.html" aria-label="Open Ramp Brief">Open Ramp Brief</a>
         </article>
       </div>
