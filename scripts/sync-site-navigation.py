@@ -4,7 +4,7 @@ from pathlib import Path
 
 PRIMARY = [
     ("Home", "/"), ("Vendors", "/vendors/"), ("Trust Index", "/trust-index.html"),
-    ("Calculator", "/calculator.html"), ("Tracker", "/tracker/"),
+    ("Calculator", "/calculator/"), ("Tracker", "/tracker/"),
     ("Supplies", "/supplies.html"), ("Education", "/education.html"),
 ]
 SECONDARY = [
