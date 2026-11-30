@@ -44,18 +44,59 @@
   <link rel="stylesheet" href="/css/affiliate-conversions.css" />
   <script src="/js/affiliate-conversions.js" defer></script>
   <link rel="stylesheet" href="/css/site-navigation.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does the Trust Index calculate vendor scores?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Protokol X combines eight weighted editorial scores. Public COA availability and third-party testing depth each account for 20 percent, and batch verification accounts for 15 percent. The remaining categories cover catalog consistency, consumer accessibility, fulfillment and support, transparency, and operational reliability. The vendor directory links to the supporting briefs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Last Verified mean in the vendor directory?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is the verification date published on the vendor profile. When a profile does not publish a date, the directory displays Date not published."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="/" aria-label="PROTOKOL X home"><span class="brand-mark">X</span><span class="brand-name">PROTOKOL <span>X</span></span></a>
-      <nav class="tabs px-site-nav" aria-label="Primary navigation">
-        <a class="tab" href="/vendors/">Vendors</a>
-        <a class="tab" href="/trust-index.html">Trust Index</a>
-        <a class="tab" href="/#research-pathway">Research Pathway</a>
-        <a class="tab" href="/#research-tools">Research Tools</a>
-        <a class="tab" href="/blog/">Blog</a>
-      </nav>
+      <!-- shared-site-nav:start -->
+<nav class="px-site-nav" aria-label="Primary navigation">
+  <div class="px-nav-primary">
+      <a href="/">Home</a>
+      <a href="/vendors/">Vendors</a>
+      <a href="/trust-index.html">Trust Index</a>
+      <a href="/calculator.html">Calculator</a>
+      <a href="https://protokolx-tracker2.netlify.app/">Tracker</a>
+      <a href="/supplies.html">Supplies</a>
+      <a href="/education.html">Education</a>
+  </div>
+  <details class="px-nav-more">
+    <summary>More</summary>
+    <div class="px-nav-secondary">
+      <a href="/systems.html">Systems Blueprint</a>
+      <a href="/#research-pathway">Research Pathway</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about.html">About</a>
+      <a href="mailto:info@protokolx.com">Contact</a>
+      <a href="/legal.html">Legal</a>
+    </div>
+  </details>
+</nav>
+<!-- shared-site-nav:end -->
       <div class="status">Trust Map</div>
     </div>
   </header>
@@ -89,6 +130,10 @@
       <div class="scale"><h2>Scoring Scale</h2><p><b>9.0 - 10</b> Exceptional</p><p><b>7.5 - 8.9</b> Strong</p><p><b>6.0 - 7.4</b> Developing</p><p><b>Below 6.0</b> Early Stage</p></div>
     </section>
     <div class="note">Trust ratings are PROTOKOL X editorial evaluations based on observable vendor signals. They are not medical claims, product guarantees, or treatment recommendations.</div>
+    <section class="summary" aria-label="Trust Index frequently asked questions"><div class="legend"><h2>Trust Index FAQ</h2>
+      <details><summary>How does the Trust Index calculate vendor scores?</summary><p>Protokol X combines eight weighted editorial scores. Public COA availability and third-party testing depth each account for 20 percent, and batch verification accounts for 15 percent. The remaining categories cover catalog consistency, consumer accessibility, fulfillment and support, transparency, and operational reliability. The vendor directory links to the supporting briefs.</p></details>
+      <details><summary>What does Last Verified mean in the vendor directory?</summary><p>It is the verification date published on the vendor profile. When a profile does not publish a date, the directory displays Date not published.</p></details>
+    </div></section>
   </main>
   <footer>PROTOKOL X - Vendor Trust Index - Updated November 2026</footer>
 </body>

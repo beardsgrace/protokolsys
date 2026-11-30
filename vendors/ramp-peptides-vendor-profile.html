@@ -598,16 +598,36 @@
     .ramp-sale .sale-cta { display:grid; place-items:center; min-height:48px; padding:.5rem 1rem; border-radius:.5rem; background:#b9f349; color:#111b0a; font-weight:900; text-decoration:none; }
     .ramp-sale :focus-visible { outline:2px solid white; outline-offset:3px; }
   </style>
+<link rel="stylesheet" href="/css/site-navigation.css" />
 </head>
 <body data-vendor="ramp">
   <header>
     <div class="nav">
       <a class="brand" href="/"><span class="brand-x">X</span><span>PROTOKOL X</span></a>
-      <div class="nav-actions">
-        <a class="nav-link" href="/">All Deals</a>
-        <a class="nav-link" href="/systems.html">Systems</a><a class="nav-link" href="/legal.html">Legal</a>
-        <a class="nav-link" href="/calculator.html">Calculator</a>
-      </div>
+      <!-- shared-site-nav:start -->
+<nav class="px-site-nav" aria-label="Primary navigation">
+  <div class="px-nav-primary">
+      <a href="/">Home</a>
+      <a href="/vendors/">Vendors</a>
+      <a href="/trust-index.html">Trust Index</a>
+      <a href="/calculator.html">Calculator</a>
+      <a href="https://protokolx-tracker2.netlify.app/">Tracker</a>
+      <a href="/supplies.html">Supplies</a>
+      <a href="/education.html">Education</a>
+  </div>
+  <details class="px-nav-more">
+    <summary>More</summary>
+    <div class="px-nav-secondary">
+      <a href="/systems.html">Systems Blueprint</a>
+      <a href="/#research-pathway">Research Pathway</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about.html">About</a>
+      <a href="mailto:info@protokolx.com">Contact</a>
+      <a href="/legal.html">Legal</a>
+    </div>
+  </details>
+</nav>
+<!-- shared-site-nav:end -->
     </div>
   </header>
 

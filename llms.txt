@@ -1,0 +1,11 @@
+# Protokol X
+
+> Protokol X publishes educational research guides, vendor documentation reviews, and its Trust Index methodology.
+
+## Editorial resources
+
+- [Vendor Directory](https://www.protokolx.com/vendors/): Published evidence scores, profile links, and verification dates where available.
+- [Trust Index methodology](https://www.protokolx.com/trust-index.html#methodology): Weighted scoring criteria for vendor documentation and operations.
+- [Systems Blueprint](https://www.protokolx.com/systems.html): Nine research foundations across Body, Mind, and Longevity.
+- [Research Blog](https://www.protokolx.com/blog/): Educational articles on evidence, verification, and research systems.
+- [About Protokol X](https://www.protokolx.com/about.html): Editorial mission and contact information.

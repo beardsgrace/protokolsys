@@ -119,7 +119,9 @@
     .hero-subtitle, .info-grid p {color:var(--text)}
     .research-tools, #research-pathway, #vendors, #trust-index {scroll-margin-top:125px}
     .pathway-links {display:grid;gap:12px;margin-top:12px}
-    .pathway-links p {margin-top:4px}
+    .pathway-links p {margin:4px 0}
+    .pathway-choice {padding:10px;border:1px solid var(--border)}
+    .pathway-choice summary {cursor:pointer;color:var(--hi);font-weight:700}
     .vendor-offers summary {cursor:pointer;color:var(--hi);font-weight:700}
     .vendor-offers .vendor-layout {margin-top:16px}
     @media (max-width:760px) {.tabs {flex-wrap:wrap;overflow:visible}}
@@ -177,13 +179,30 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="/" aria-label="PROTOKOL X home"><span class="brand-mark">X</span><span class="brand-name">PROTOKOL <span>X</span></span></a>
-      <nav class="tabs px-site-nav" aria-label="Primary navigation">
-        <a class="tab" href="/vendors/">Vendors</a>
-        <a class="tab" href="/trust-index.html">Trust Index</a>
-        <a class="tab" href="#research-pathway">Research Pathway</a>
-        <a class="tab" href="#research-tools">Research Tools</a>
-        <a class="tab" href="/blog/">Blog</a>
-      </nav>
+      <!-- shared-site-nav:start -->
+<nav class="px-site-nav" aria-label="Primary navigation">
+  <div class="px-nav-primary">
+      <a href="/" aria-current="page">Home</a>
+      <a href="/vendors/">Vendors</a>
+      <a href="/trust-index.html">Trust Index</a>
+      <a href="/calculator.html">Calculator</a>
+      <a href="https://protokolx-tracker2.netlify.app/">Tracker</a>
+      <a href="/supplies.html">Supplies</a>
+      <a href="/education.html">Education</a>
+  </div>
+  <details class="px-nav-more">
+    <summary>More</summary>
+    <div class="px-nav-secondary">
+      <a href="/systems.html">Systems Blueprint</a>
+      <a href="/#research-pathway">Research Pathway</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about.html">About</a>
+      <a href="mailto:info@protokolx.com">Contact</a>
+      <a href="/legal.html">Legal</a>
+    </div>
+  </details>
+</nav>
+<!-- shared-site-nav:end -->
       <div class="status">Deals Live</div>
     </div>
   </header>
@@ -220,9 +239,21 @@
         <h2>Research Pathway</h2>
         <p>Choose what you want to verify.</p>
         <div class="pathway-links">
-          <div><a class="button" href="/vendors/#evidence">Batch records</a><p>Compare published scores for COA availability and batch verification.</p></div>
-          <div><a class="button" href="/vendors/#evidence">Testing lab</a><p>Compare published testing-depth scores, then open a vendor brief to see the supporting documentation.</p></div>
-          <div><a class="button" href="/trust-index.html#methodology">Learn the criteria</a><p>See what the Trust Index measures and how each category is weighted.</p></div>
+          <details class="pathway-choice" name="research-priority" open>
+            <summary>Batch records</summary>
+            <p><strong>Why this matches:</strong> Compare COA availability and batch verification scores side by side.</p>
+            <a href="/vendors/#evidence">Compare batch evidence</a>
+          </details>
+          <details class="pathway-choice" name="research-priority">
+            <summary>Testing lab</summary>
+            <p><strong>Why this matches:</strong> The testing-depth scores give you a starting point. The linked briefs explain the testing documentation behind each score.</p>
+            <a href="/vendors/#evidence">Compare testing evidence</a>
+          </details>
+          <details class="pathway-choice" name="research-priority">
+            <summary>Learn the criteria</summary>
+            <p><strong>Why this matches:</strong> The methodology shows how each category contributes to the overall score.</p>
+            <a href="/trust-index.html#methodology">Read the scoring criteria</a>
+          </details>
         </div>
       </div>
     </section>
