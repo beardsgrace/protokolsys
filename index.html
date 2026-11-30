@@ -126,6 +126,14 @@
     .vendor-offers .vendor-layout {margin-top:16px}
     @media (max-width:760px) {.tabs {flex-wrap:wrap;overflow:visible}}
     @media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
+
+    .trust-weights {margin:16px 0}
+    .trust-weights figcaption {margin-bottom:7px;color:var(--hi);font-weight:700}
+    .trust-weights ul {display:grid;gap:5px;padding:0;list-style:none}
+    .trust-weights li {display:grid;grid-template-columns:minmax(0,1.55fr) minmax(24px,1fr) 3ch;gap:9px;align-items:center;font-size:.88rem}
+    .trust-weights strong {color:var(--hi);text-align:right;font-variant-numeric:tabular-nums}
+    .trust-weight-track {display:block;height:6px;background:#162638}
+    .trust-weight-track span {display:block;height:100%;background:var(--blue)}
   </style>
   <link rel="stylesheet" href="/css/affiliate-conversions.css" />
   <script src="/js/affiliate-conversions.js" defer></script>
@@ -234,7 +242,22 @@
     </section>
 
     <section class="content-section info-grid" aria-label="Vendor research starting points">
-      <div class="info-card" id="trust-index"><h2>Vendor Trust Index</h2><p>See how public COA access, testing, batch verification, and other evidence contribute to each score.</p><p><a href="/trust-index.html#methodology">Read the methodology</a></p></div>
+      <div class="info-card" id="trust-index"><h2>Vendor Trust Index</h2><p>See how public COA access, testing, batch verification, and other evidence contribute to each score.</p>
+        <figure class="trust-weights">
+          <figcaption>What goes into the score</figcaption>
+          <ul>
+            <li><span>Public COA availability</span><span class="trust-weight-track" aria-hidden="true"><span style="width:100%"></span></span><strong>20%</strong></li>
+            <li><span>Third-party testing depth</span><span class="trust-weight-track" aria-hidden="true"><span style="width:100%"></span></span><strong>20%</strong></li>
+            <li><span>Batch verification</span><span class="trust-weight-track" aria-hidden="true"><span style="width:75%"></span></span><strong>15%</strong></li>
+            <li><span>Catalog consistency</span><span class="trust-weight-track" aria-hidden="true"><span style="width:50%"></span></span><strong>10%</strong></li>
+            <li><span>Consumer accessibility</span><span class="trust-weight-track" aria-hidden="true"><span style="width:50%"></span></span><strong>10%</strong></li>
+            <li><span>Fulfillment &amp; support</span><span class="trust-weight-track" aria-hidden="true"><span style="width:50%"></span></span><strong>10%</strong></li>
+            <li><span>Transparency practices</span><span class="trust-weight-track" aria-hidden="true"><span style="width:50%"></span></span><strong>10%</strong></li>
+            <li><span>Operational reliability</span><span class="trust-weight-track" aria-hidden="true"><span style="width:25%"></span></span><strong>5%</strong></li>
+          </ul>
+        </figure>
+        <p><a href="/trust-index.html#methodology">Read the methodology</a></p>
+      </div>
       <div class="info-card" id="research-pathway">
         <h2>Research Pathway</h2>
         <p>Choose what you want to verify.</p>
