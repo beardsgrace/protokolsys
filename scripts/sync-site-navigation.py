@@ -4,7 +4,7 @@ from pathlib import Path
 
 PRIMARY = [
     ("Home", "/"), ("Vendors", "/vendors/"), ("Trust Index", "/trust-index.html"),
-    ("Calculator", "/calculator.html"), ("Tracker", "https://protokolx-tracker2.netlify.app/"),
+    ("Calculator", "/calculator.html"), ("Tracker", "/tracker/"),
     ("Supplies", "/supplies.html"), ("Education", "/education.html"),
 ]
 SECONDARY = [

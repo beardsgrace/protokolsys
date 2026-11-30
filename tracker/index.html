@@ -1,28 +1,78 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Redirects an older PROTOKOL X URL to the current canonical page." />
-  <meta name="robots" content="noindex, follow" />
-  <meta http-equiv="refresh" content="0; url=https://protokolx-tracker2.netlify.app/" />
-  <link rel="canonical" href="https://protokolx-tracker2.netlify.app/" />
-  <title>Redirect | PROTOKOL X</title>
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.protokolx.com/tracker/" />
-  <meta property="og:title" content="Redirect | PROTOKOL X" />
-  <meta property="og:description" content="Redirects an older PROTOKOL X URL to the current canonical page." />
-  <meta property="og:site_name" content="PROTOKOL X" />
-  <meta property="og:image" content="https://www.protokolx.com/assets/og-default.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Redirect | PROTOKOL X" />
-  <meta name="twitter:description" content="Redirects an older PROTOKOL X URL to the current canonical page." />
-  <meta name="twitter:image" content="https://www.protokolx.com/assets/og-default.png" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the free Protokol X Tracker for organizing research logs, reviewing session history, and exporting PDF reports and JSON backups.">
+  <link rel="canonical" href="https://www.protokolx.com/tracker/">
+  <title>Protocol Tracker | PROTOKOL X</title>
+  <style>
+    :root { color-scheme:dark; background:#071018; color:#eef8ff; font:16px/1.6 system-ui,sans-serif; }
+    body { margin:0; }
+    header,main,footer { width:min(960px,calc(100% - 32px)); margin:auto; }
+    header { padding:16px 0; }
+    a { color:#87d6ff; }
+    .brand { font-weight:800; letter-spacing:.12em; }
+    .hero,.launch,.card { padding:clamp(18px,4vw,40px); border:1px solid #365775; background:#101d29; }
+    .hero { background:linear-gradient(130deg,#101d29,#172d40); }
+    h1 { font-size:clamp(2.4rem,7vw,4.5rem); line-height:1.05; margin:.2em 0; }
+    h2 { margin-top:0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr)); gap:12px; margin:16px 0; }
+    .launch { margin:16px 0; }
+    .button { display:inline-block; padding:12px 18px; background:#87d6ff; color:#071018; font-weight:800; text-decoration:none; }
+    footer { padding:24px 0; }
+  </style>
+<link rel="stylesheet" href="/css/site-navigation.css" />
 </head>
 <body>
-  <p>Redirecting to <a href="https://protokolx-tracker2.netlify.app/">https://protokolx-tracker2.netlify.app/</a>.</p>
-  <script>window.location.replace('https://protokolx-tracker2.netlify.app/');</script>
+  <header>
+    <a class="brand" href="/">PROTOKOL X</a>
+    <!-- shared-site-nav:start -->
+<nav class="px-site-nav" aria-label="Primary navigation">
+  <div class="px-nav-primary">
+      <a href="/">Home</a>
+      <a href="/vendors/">Vendors</a>
+      <a href="/trust-index.html">Trust Index</a>
+      <a href="/calculator.html">Calculator</a>
+      <a href="/tracker/" aria-current="page">Tracker</a>
+      <a href="/supplies.html">Supplies</a>
+      <a href="/education.html">Education</a>
+  </div>
+  <details class="px-nav-more">
+    <summary>More</summary>
+    <div class="px-nav-secondary">
+      <a href="/systems.html">Systems Blueprint</a>
+      <a href="/#research-pathway">Research Pathway</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about.html">About</a>
+      <a href="mailto:info@protokolx.com">Contact</a>
+      <a href="/legal.html">Legal</a>
+    </div>
+  </details>
+</nav>
+<!-- shared-site-nav:end -->
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="tracker-title">
+      <p>Documentation over memory</p>
+      <h1 id="tracker-title">Protocol Tracker</h1>
+      <p>Keep protocols, session history, and observations in one place so you can review what happened and when. The Tracker is free to use and works on mobile and desktop.</p>
+    </section>
+    <section class="grid" aria-label="Tracker features">
+      <article class="card"><h2>Record the details</h2><p>Log entries and observations as they happen, then revisit them in your session history.</p></article>
+      <article class="card"><h2>Review your records</h2><p>Use PDF reports to summarize a date range and export a JSON backup for archiving or moving to another device.</p></article>
+    </section>
+    <section class="launch" aria-labelledby="launch-title">
+      <h2 id="launch-title">Open the Tracker</h2>
+      <p>The app opens on Netlify, where the Tracker runs and existing records can be accessed on the same browser and device.</p>
+      <a class="button" href="https://protokolx-tracker2.netlify.app/">Launch Protocol Tracker</a>
+    </section>
+    <section class="card" aria-labelledby="tracker-guide">
+      <h2 id="tracker-guide">Install it on your phone</h2>
+      <p>Open the app and use your browser’s home screen or install option for quick access. The full guide covers setup, reports, and backups.</p>
+      <a href="/blog/protocol-tracker.html">Read the Protocol Tracker guide</a>
+    </section>
+  </main>
+  <footer>PROTOKOL X · For research documentation and education.</footer>
 </body>
 </html>
