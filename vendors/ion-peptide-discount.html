@@ -786,7 +786,7 @@
       <h2 id="ion-sale-title">ION Cyber Monday Deals</h2>
       <form method="dialog"><button type="submit" aria-label="Close Cyber Monday offer" autofocus>×</button></form>
     </div>
-    <p class="ion-sale-details">Monday, November 30 · 10 a.m.–10 p.m. EST. Featured deals rotate at 2 and 6 p.m. EST.</p>
+    <p class="ion-sale-details">Monday, November 30 · First featured deals start at 10 a.m. EST. Deals rotate at 2 and 6 p.m. EST and end at 10 p.m. EST.</p>
     <img data-src="/assets/vendors/ion-cyber-monday-2026.jpg" width="1023" height="1368" alt="ION Monday Research Savings flyer. Rotating 50% off featured deals, 40% off sitewide, extra 17% off with Ion Elite Pass code MikeyB7189, and extra 5% off with ACH.">
     <div class="ion-sale-details">
       <p><strong>ION Elite Pass — 17% off with code MikeyB7189</strong></p>
@@ -799,10 +799,9 @@
     (() => {
       const dialog = document.getElementById('ion-cyber-monday');
       if (typeof dialog.showModal !== 'function') return;
-      const startsAt = Date.parse('2026-11-30T10:00:00-05:00');
       const endsAt = Date.parse('2026-11-30T22:00:00-05:00');
       const now = Date.now();
-      if (now < startsAt || now >= endsAt) return;
+      if (now >= endsAt) return;
       const campaignKey = 'px-ion-cyber-monday-2026-dismissed';
       try {
         if (sessionStorage.getItem(campaignKey)) return;
