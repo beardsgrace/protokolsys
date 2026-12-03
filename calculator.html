@@ -17,9 +17,20 @@
       --mono:'Share Tech Mono',monospace; --cond:'Barlow Condensed',sans-serif; --body:'Barlow',sans-serif;
     }
     [data-theme="light"] {
-      --bg:#8f9aa6; --panel:#788694; --panel2:#697785; --border:#536474;
-      --text:#101923; --dim:#263747; --muted:#455768; --shadow:rgba(20,30,42,.16);
+      color-scheme:light;
+      --bg:#f4f8fc; --panel:#ffffff; --panel2:#f0f6fc; --border:#b9cbdc;
+      --text:#102236; --dim:#30465b; --muted:#4e6479; --shadow:rgba(36,66,96,.08);
+      --blue:#0069ae; --blue2:#00578f; --gold:#925500; --green:#06704b;
     }
+    [data-theme="light"] body { background:linear-gradient(180deg,var(--bg),#fff); }
+    [data-theme="light"] .hero { background:linear-gradient(120deg,#eaf5ff,#fff); }
+    [data-theme="light"] .card { background:var(--panel); }
+    [data-theme="light"] :is(input,select,textarea) { background:#fff; border-color:#738da5; }
+    [data-theme="light"] :is(input,textarea)::placeholder { color:var(--muted); opacity:1; }
+    [data-theme="light"] :is(.tab,.choice,.icon-btn) { border-color:#738da5; }
+    [data-theme="light"] :is(.tab,.choice).active { border-color:var(--blue); background:#e0f1ff; }
+    [data-theme="light"] .primary-btn { color:#fff; }
+    [data-theme="light"] .danger-btn { color:#9a2634; border-color:#bd6670; }
     * { box-sizing:border-box; }
     body {
       margin:0; min-height:100vh; color:var(--text); font-family:var(--body);
@@ -355,7 +366,7 @@
     }
     function applyTheme() {
       document.documentElement.setAttribute('data-theme', state.theme);
-      $('themeColor').setAttribute('content', state.theme === 'dark' ? '#060A14' : '#8f9aa6');
+      $('themeColor').setAttribute('content', state.theme === 'dark' ? '#060A14' : getComputedStyle(document.documentElement).getPropertyValue('--bg').trim());
     }
     function toggleTheme() {
       state.theme = state.theme === 'dark' ? 'light' : 'dark';
