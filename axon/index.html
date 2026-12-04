@@ -2051,6 +2051,42 @@
   });
 })();
 </script>
+
+  <style>#axon-flash-sale{padding:0;border:1px solid #496582;border-radius:16px;background:#101e32;color:#f4f8ff;width:min(460px, calc(100% - 24px));max-height:calc(100dvh - 24px);box-shadow:0 14px 60px #0008;overflow:auto}
+#axon-flash-sale::backdrop{background:#040911cf}
+#axon-flash-sale header{display:flex;align-items:center;justify-content:space-between;padding:4px 12px 4px 16px;font-weight:700;letter-spacing:.06em}
+#axon-flash-sale .close{min-width:44px;min-height:44px;background:transparent;color:inherit;border:0;font-size:27px}
+#axon-flash-sale footer{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;padding:13px 12px}
+#axon-flash-sale .code{background:#dceeff;color:#10244a;padding:5px 12px;border-radius:6px;font-size:1.1rem}
+#axon-flash-sale small{display:block;flex-basis:100%;text-align:center;color:#c8d7e9}
+#axon-flash-sale *{box-sizing:border-box}
+#axon-flash-sale img{display:block;width:100%;height:auto}
+</style>
+  <template id="axon-flash-sale-template">
+    <dialog id="axon-flash-sale" aria-label="Axon flash sale">
+      <header><span>AD</span><form method="dialog"><button class="close" type="submit" aria-label="Close pop-up">×</button></form></header>
+      <a class="js-track" data-ga-event="outbound_axon_click" href="https://axonpeptide.com/?ref=SMPGF6HB">
+        <img src="axon-glow-flash-sale-dec-2026.webp" width="709" height="686" alt="Shop Axon GLOW research. Flash sale: $30 off orders of $150 or more. Ends Sunday, December 6 at 11:59 p.m. Eastern.">
+      </a>
+      <footer><span>Affiliate code</span><strong class="code">Axon MB</strong><small>For research and educational purposes only.</small></footer>
+    </dialog>
+  </template>
+  <script>
+    (() => {
+      // Keep the offer visible through the last advertised minute in Eastern time.
+      const expiresAt = Date.parse('2026-12-07T00:00:00-05:00');
+      const remaining = expiresAt - Date.now();
+      if (remaining <= 0) return;
+
+      const template = document.getElementById('axon-flash-sale-template');
+      const popup = template.content.firstElementChild.cloneNode(true);
+      if (typeof popup.showModal !== 'function') return;
+
+      template.after(popup);
+      popup.showModal();
+      setTimeout(() => popup.remove(), remaining);
+    })();
+  </script>
 </body>
 </html>
 
