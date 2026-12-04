@@ -47,3 +47,22 @@
 @media (max-width: 1100px) {
   .header-inner > .px-site-nav { grid-column: 1 / -1; order: 3; }
 }
+
+.px-site-nav .px-nav-search {
+  display: inline-flex;
+  gap: .35rem;
+  align-items: center;
+  min-height: 44px;
+  padding: .45rem .55rem;
+  border: 1px solid #365775;
+  border-radius: .25rem;
+  color: #a3ddff;
+}
+.px-nav-search svg { flex: none; }
+.px-site-nav .px-nav-search:focus-visible {
+  outline: 2px solid #a3ddff;
+  outline-offset: 1px;
+}
+@media (max-width: 420px) {
+  .px-site-nav .px-nav-search { padding-inline: .4rem; gap: .2rem; }
+}

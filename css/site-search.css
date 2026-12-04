@@ -1,0 +1,29 @@
+:root { color-scheme: dark; --ink: #edf7ff; --muted: #b8ccd8; --cyan: #79d0ff; --border: #365775; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; background: radial-gradient(ellipse at top, #10283b, #04080d 55%); min-height: 100vh; }
+a { color: var(--cyan); }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+.site-header { background: #071018; border-bottom: 1px solid var(--border); }
+.header-inner { max-width: 90rem; margin: auto; padding: .5rem clamp(.6rem, 2vw, 1.5rem); display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: .6rem; }
+.search-brand { color: var(--ink); font-weight: 800; letter-spacing: .12em; text-decoration: none; white-space: nowrap; }
+.search-brand span, .kicker { color: var(--cyan); }
+main { max-width: 52rem; margin: 0 auto; padding: clamp(1.2rem, 5vw, 4rem) clamp(.8rem, 4vw, 2rem) 4rem; }
+.kicker { margin: 0; font: 700 .8rem/1.5 ui-monospace, monospace; letter-spacing: .12em; }
+h1 { margin: .3rem 0; font-size: clamp(1.85rem, 6vw, 3.4rem); line-height: 1.08; }
+main > p:not(.kicker), li p { color: var(--muted); }
+label { display: block; font-weight: 650; margin-block: 1.4rem .4rem; }
+.search-controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+input, button { min-height: 46px; border: 1px solid var(--border); border-radius: .3rem; padding: .55rem .75rem; font: inherit; }
+input { flex: 1 1 12rem; min-width: 0; color: var(--ink); background: #091520; }
+input::placeholder { color: var(--muted); }
+button { color: #041321; background: var(--cyan); font-weight: 750; cursor: pointer; }
+button:hover { background: #afe4ff; }
+.privacy-note, .result-kind { font-size: .84rem; }
+#search-status { margin: 1.4rem 0 .55rem; }
+#search-results { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
+#search-results li { padding: .8rem 1rem; border: 1px solid var(--border); border-radius: .35rem; background: #0a1621; overflow-wrap: anywhere; }
+#search-results h2 { font-size: 1.07rem; margin: 0; }
+#search-results p { margin: .28rem 0 0; }
+#search-results .result-kind { color: #a3ddff; font-weight: 650; }
+.skip-link { position: absolute; z-index: 20; padding: .5rem; background: #071018; transform: translateY(-200%); }
+.skip-link:focus { transform: none; }
