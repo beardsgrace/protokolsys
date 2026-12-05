@@ -182,6 +182,18 @@
     .deal-notice :focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
   </style>
   <link rel="stylesheet" href="/css/site-navigation.css" />
+  <style>
+    .px-site-nav .px-nav-primary .px-nav-vendors {
+      background: #ffdc24;
+      color: #000;
+      font-weight: 800;
+      box-shadow: 0 0 11px #ffdc2455;
+    }
+    .px-site-nav .px-nav-primary .px-nav-vendors:focus-visible {
+      outline: 2px solid #000;
+      outline-offset: -3px;
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -191,7 +203,7 @@
 <nav class="px-site-nav" aria-label="Primary navigation">
   <div class="px-nav-primary">
       <a href="/" aria-current="page">Home</a>
-      <a href="/vendors/">Vendors</a>
+      <a class="px-nav-vendors" href="/vendors/">Vendors</a>
       <a href="/trust-index.html">Trust Index</a>
       <a href="/calculator/">Calculator</a>
       <a href="/tracker/">Tracker</a>
