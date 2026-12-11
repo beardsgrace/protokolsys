@@ -785,28 +785,31 @@
   </main>
 
   <footer>PROTOKOL X - ION Peptide vendor trust profile - Updated November 13, 2026</footer>
-  <dialog class="ion-sale" id="ion-cyber-monday" aria-labelledby="ion-sale-title">
+  <dialog class="ion-sale" id="ion-december-sale" aria-labelledby="ion-sale-title">
     <div class="ion-sale-head">
-      <h2 id="ion-sale-title">ION Cyber Monday Deals</h2>
-      <form method="dialog"><button type="submit" aria-label="Close Cyber Monday offer" autofocus>×</button></form>
+      <h2 id="ion-sale-title">ION December Sale</h2>
+      <form method="dialog"><button type="submit" aria-label="Close December sale offer" autofocus>×</button></form>
     </div>
-    <p class="ion-sale-details">Monday, November 30 · First featured deals start at 10 a.m. EST. Deals rotate at 2 and 6 p.m. EST and end at 10 p.m. EST.</p>
-    <img data-src="/assets/vendors/ion-cyber-monday-2026.jpg" width="1023" height="1368" alt="ION Monday Research Savings flyer. Rotating 50% off featured deals, 40% off sitewide, extra 17% off with Ion Elite Pass code MikeyB7189, and extra 5% off with ACH.">
+    <a href="https://ionpeptide.com/?ref=mikeyb7189" target="_blank" rel="noopener sponsored" data-ga-event="vendor_click_ion" data-ga-vendor="ION Peptide" aria-label="Shop ION December Sale (opens in a new tab)">
+      <img data-src="/assets/vendors/ion-december-sale-2026.png" width="1122" height="1402" alt="ION December Sale: 40% off sitewide, extra 17% off with code mikeyb7189, and extra 5% off with ACH. Discounts applied sequentially; bulk discounts excluded. For laboratory research only.">
+    </a>
     <div class="ion-sale-details">
-      <p><strong>ION Elite Pass — 17% off with code MikeyB7189</strong></p>
+      <p><strong>Extra 17% off with code mikeyb7189</strong></p>
       <p>For laboratory research use only. Confirm the final discount at checkout.</p>
-      <a class="cta" href="https://ionpeptide.com/?ref=mikeyb7189" target="_blank" rel="noopener sponsored" data-ga-event="vendor_click_ion" data-ga-vendor="ION Peptide">Shop ION Cyber Monday Deals</a>
+      <a class="cta" href="https://ionpeptide.com/?ref=mikeyb7189" target="_blank" rel="noopener sponsored" data-ga-event="vendor_click_ion" data-ga-vendor="ION Peptide">Shop ION</a>
       <p class="note">PROTOKOL X may earn a commission through this affiliate link.</p>
     </div>
   </dialog>
   <script>
     (() => {
-      const dialog = document.getElementById('ion-cyber-monday');
+      const dialog = document.getElementById('ion-december-sale');
       if (typeof dialog.showModal !== 'function') return;
-      const endsAt = Date.parse('2026-11-30T22:00:00-05:00');
+      const startsAt = Date.parse('2026-12-11T00:00:00-08:00');
+      // Provisional display cutoff, not a confirmed vendor sale end date.
+      const endsAt = Date.parse('2027-01-01T00:00:00-08:00');
       const now = Date.now();
-      if (now >= endsAt) return;
-      const campaignKey = 'px-ion-cyber-monday-2026-dismissed';
+      if (now < startsAt || now >= endsAt) return;
+      const campaignKey = 'px-ion-december-sale-2026-dismissed';
       try {
         if (sessionStorage.getItem(campaignKey)) return;
       } catch {
@@ -830,9 +833,15 @@
       const flyer = dialog.querySelector('img[data-src]');
       flyer.src = flyer.dataset.src;
       dialog.showModal();
-      setTimeout(() => {
-        if (dialog.open) dialog.close();
-      }, endsAt - Date.now());
+      function checkExpiry() {
+        const remaining = endsAt - Date.now();
+        if (remaining <= 0) {
+          if (dialog.open) dialog.close();
+          return;
+        }
+        setTimeout(checkExpiry, Math.min(remaining, 2147483647));
+      }
+      checkExpiry();
     })();
   </script>
   <script>
@@ -850,5 +859,3 @@
   <script src="/js/vendor-events.js" defer></script>
 </body>
 </html>
-
-
