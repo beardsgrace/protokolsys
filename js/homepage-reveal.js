@@ -106,10 +106,11 @@
     var ticking = false;
     function update() {
       ticking = false;
+      /* Starts lighting as the card comes up from the bottom of the screen,
+         fully lit by the time it reaches the upper third */
       var r = band.getBoundingClientRect();
-      var run = r.height - window.innerHeight;
-      if (run <= 0) run = window.innerHeight;
-      var p = (-r.top + window.innerHeight * 0.25) / (run * 0.8);
+      var vh = window.innerHeight;
+      var p = (vh * 0.9 - r.top) / (vh * 0.55);
       p = Math.max(0, Math.min(1, p));
       var lit = Math.round(p * letters.length);
       for (var i = 0; i < letters.length; i++) letters[i].classList.toggle('lit', i < lit);
