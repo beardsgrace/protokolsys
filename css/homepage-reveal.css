@@ -1,0 +1,76 @@
+/* Homepage intro typing + "Clarity Over Noise" scroll statement.
+   Uses the homepage tokens: --blue, --blue2, --gold, --hi, --dim, --cond, --mono. */
+
+/* Typing: characters/words keep their space while hidden, so nothing jumps */
+.px-reveal .hero-kicker,
+.px-reveal .hero-title,
+.px-reveal .hero-subtitle { visibility: hidden; }
+.px-typing .hero-kicker,
+.px-typing .hero-title,
+.px-typing .hero-subtitle { visibility: visible; }
+.px-ch, .px-wd { opacity: 0; }
+.px-ch.on { opacity: 1; }
+.px-wd { transition: opacity .2s ease; }
+.px-wd.on { opacity: 1; }
+/* The site colors every span in the headline blue; keep "Verify then" white */
+.hero-title .px-ch { color: inherit; }
+.px-cursor { display: inline-block; width: 0; height: 0; position: relative; vertical-align: baseline; }
+.px-cursor::after {
+  content: ""; position: absolute; left: .06em; bottom: 0;
+  width: max(3px, .07em); height: .74em;
+  background: var(--blue); box-shadow: 0 0 12px rgba(0,168,255,.7);
+  animation: px-blink .9s steps(1) infinite;
+}
+.hero-kicker .px-cursor::after { height: 1em; bottom: -.15em; }
+.hero-subtitle .px-cursor::after { height: .95em; bottom: -.18em; }
+@keyframes px-blink { 50% { opacity: 0; } }
+.px-reveal .hero-actions { opacity: 0; transform: translateY(8px); transition: opacity .5s ease, transform .5s ease; }
+.px-reveal .hero-actions.on { opacity: 1; transform: none; }
+
+/* Clarity Over Noise: pinned statement lit by scroll position */
+.clarity-band { position: relative; height: 230vh; margin-top: 16px; }
+.clarity-pin {
+  position: sticky; top: 64px; height: calc(100vh - 64px); min-height: 360px;
+  display: grid; place-items: center; text-align: center;
+  padding: clamp(18px, 4vw, 50px);
+  border: 1px solid rgba(0,168,255,.22);
+  background: radial-gradient(circle at 50% 45%, rgba(0,168,255,.12), transparent 34%),
+              linear-gradient(180deg, rgba(5,10,15,.86), rgba(2,4,6,.96));
+  overflow: hidden;
+}
+.clarity-pin::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(circle, rgba(255,255,255,.14) 1px, transparent 1.5px);
+  background-size: 7px 7px; opacity: .1; mix-blend-mode: screen;
+}
+.clarity-line {
+  position: relative; margin: 0;
+  font-family: var(--cond); font-weight: 900; text-transform: uppercase;
+  letter-spacing: .04em; line-height: .88;
+  font-size: clamp(58px, 12.5vw, 176px);
+  color: var(--hi); text-wrap: balance;
+}
+.clarity-line .px-l { color: rgba(120,147,163,.16); transition: color .14s ease, text-shadow .14s ease; }
+.clarity-line .px-l.lit { color: var(--hi); text-shadow: 0 0 28px rgba(0,168,255,.18); }
+.clarity-line .px-l.lit.blue { color: var(--blue); text-shadow: 0 0 30px rgba(0,168,255,.35); }
+.clarity-sub {
+  position: relative; margin: 26px 0 0;
+  font-family: var(--mono); font-size: clamp(12px, 1.6vw, 15px);
+  letter-spacing: .18em; text-transform: uppercase; color: var(--gold);
+  opacity: 0; transition: opacity .5s ease;
+}
+.clarity-sub.on { opacity: 1; }
+
+@media (max-width: 760px) {
+  .clarity-band { height: 200vh; margin-top: 10px; }
+  .clarity-pin { top: 52px; height: calc(100vh - 52px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clarity-band { height: auto; }
+  .clarity-pin { position: relative; top: 0; height: auto; min-height: 0; padding: clamp(40px, 8vw, 90px) 18px; }
+  .clarity-line .px-l { color: var(--hi); }
+  .clarity-line .px-l.blue { color: var(--blue); }
+  .clarity-sub { opacity: 1; }
+  .px-cursor::after { animation: none; }
+}
