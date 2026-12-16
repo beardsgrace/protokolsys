@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GHVBPQ6KQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GHVBPQ6KQ4');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Right Lab, Wrong Lot? Check the Number on the Vial | PROTOKOL X</title>
+  <meta name="description" content="Check the lot number on a vial against its certificate of analysis (COA) and learn what to ask when the numbers differ." />
+  <link rel="canonical" href="https://www.protokolx.com/blog/preptech-match-the-lot.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root{--black:#020406;--border:rgba(0,168,255,.22);--blue:#00a8ff;--blue-soft:#67caff;--gold:#ffaa00;--text:#b8ccd8;--hi:#eef8ff;--mono:'Share Tech Mono',monospace;--cond:'Barlow Condensed',sans-serif;--body:'Barlow',sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;color:var(--text);font-family:var(--body);line-height:1.72;background:radial-gradient(circle at 50% -12%,rgba(0,168,255,.24),transparent 34%),radial-gradient(circle at 82% 18%,rgba(0,168,255,.13),transparent 28%),linear-gradient(180deg,#020406 0%,#071019 48%,#020406 100%);overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(circle,rgba(0,168,255,.13) 1px,transparent 1.4px),linear-gradient(rgba(0,168,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,168,255,.035) 1px,transparent 1px);background-size:120px 120px,42px 42px,42px 42px;opacity:.18;mask-image:radial-gradient(ellipse at center,black 18%,rgba(0,0,0,.72) 62%,transparent 100%)}
+    a{color:var(--blue-soft);text-decoration-thickness:1px;text-underline-offset:.22em}
+    .site-header{position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(0,168,255,.2);background:rgba(2,4,6,.9);backdrop-filter:blur(14px)}
+    .header-inner{width:min(1440px,100%);margin:0 auto;padding:10px clamp(12px,2vw,26px);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center}
+    .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none}.brand-mark{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--blue);color:var(--hi);font-family:var(--cond);font-weight:900;font-size:24px;box-shadow:0 0 18px rgba(0,168,255,.28);background:rgba(0,168,255,.08)}.brand-name{font-family:var(--cond);font-weight:900;color:var(--hi);letter-spacing:.18em;font-size:22px;text-transform:uppercase;white-space:nowrap}.brand-name span{color:var(--blue)}
+    .tabs{display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:5px 0}.tabs::-webkit-scrollbar{display:none}.tab{flex:0 0 auto;padding:8px 10px;border:1px solid rgba(0,168,255,.22);color:var(--text);text-decoration:none;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,168,255,.045)}.tab:hover,.tab:focus-visible,.tab.active{border-color:var(--blue);color:var(--hi);outline:none}
+    .status{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid rgba(255,170,0,.35);color:var(--gold);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;background:rgba(255,170,0,.05)}.status:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px rgba(255,170,0,.8)}
+    article{position:relative;z-index:1;width:min(1120px,calc(100% - 28px));margin:0 auto;padding:clamp(18px,3vw,42px) 0 38px}
+    article>header{max-width:960px;margin:0 auto 18px;padding:clamp(28px,5vw,62px);border:1px solid var(--border);background:radial-gradient(circle at 82% 18%,rgba(0,168,255,.22),transparent 31%),linear-gradient(135deg,rgba(0,168,255,.09),rgba(5,10,16,.94) 52%,rgba(2,4,6,.98));box-shadow:0 26px 80px rgba(0,0,0,.38);overflow:hidden}
+    article>header>p:first-child{margin:0 0 18px;color:rgba(103,202,255,.72);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    h1,h2,h3{font-family:var(--cond);color:var(--hi);text-transform:uppercase;letter-spacing:.045em}h1{max-width:850px;margin:0;font-size:clamp(52px,8vw,104px);line-height:.88}h2{margin:0 0 18px;font-size:clamp(30px,4.5vw,54px);line-height:.95}h3{margin:24px 0 6px;color:var(--blue-soft);font-size:24px;line-height:1}
+    p,li{font-size:18px}blockquote{margin:28px 0 0;padding:18px 20px;border:1px solid rgba(255,170,0,.28);border-left:4px solid var(--gold);background:rgba(255,170,0,.055);color:rgba(238,248,255,.82)}blockquote:before{content:"Research Notice";display:block;margin-bottom:8px;color:var(--gold);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    hr{width:min(850px,100%);border:0;border-top:1px solid rgba(0,168,255,.14);margin:22px auto}
+    section{position:relative;width:min(850px,100%);margin:0 auto;padding:clamp(22px,4vw,38px);border:1px solid rgba(0,168,255,.16);background:linear-gradient(145deg,rgba(0,168,255,.055),rgba(5,10,16,.9) 42%,rgba(2,4,6,.96));box-shadow:0 18px 50px rgba(0,0,0,.26);overflow:hidden}section:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 92% 6%,rgba(0,168,255,.12),transparent 30%);opacity:.8}section>*{position:relative;z-index:1}
+    .coa-reference-card{width:min(980px,100%);border-color:rgba(0,168,255,.26);background:linear-gradient(145deg,rgba(0,168,255,.08),rgba(5,10,16,.94) 42%,rgba(2,4,6,.98));box-shadow:0 24px 70px rgba(0,0,0,.38)}
+    .coa-reference-card .visual-frame{margin-top:22px;padding:12px;border:1px solid rgba(0,168,255,.34);border-radius:12px;background:rgba(0,0,0,.28);box-shadow:0 0 34px rgba(0,168,255,.14),0 24px 70px rgba(0,0,0,.32)}
+    .coa-reference-card img{display:block;width:100%;max-width:100%;height:auto;margin:0 auto;border-radius:9px}.coa-reference-card figcaption{margin-top:12px;color:rgba(184,204,216,.78);font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-align:center}
+    footer{width:min(960px,100%);margin:0 auto;padding:8px 0 40px}footer>p{width:min(850px,100%);margin:0 auto 24px;color:rgba(184,204,216,.68);font-size:15px}footer h3{width:min(850px,100%);margin:0 auto 14px;color:var(--gold);font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}footer ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}footer li{margin:0;font-size:16px}footer li a{display:block;min-height:86px;padding:16px;border:1px solid rgba(0,168,255,.18);background:rgba(5,10,16,.64);color:var(--text);text-decoration:none;transition:transform 200ms ease,border-color 200ms ease,box-shadow 200ms ease}footer li a:hover,footer li a:focus-visible{transform:translateY(-3px);border-color:rgba(0,168,255,.56);color:var(--hi);box-shadow:0 0 24px rgba(0,168,255,.14);outline:none}
+    @media(max-width:760px){.header-inner{grid-template-columns:1fr auto;gap:8px;padding:8px 10px}.tabs{grid-column:1/-1;order:3}.status{display:none}article{width:min(100% - 18px,1120px)}article>header,section{padding:20px}p,li{font-size:17px}footer ul{grid-template-columns:1fr}.brand-name{font-size:18px;letter-spacing:.12em}}
+  </style>
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.protokolx.com/blog/preptech-match-the-lot.html" />
+  <meta property="og:title" content="Right Lab, Wrong Lot? Check the Number on the Vial | PROTOKOL X" />
+  <meta property="og:description" content="Check the lot number on a vial against its certificate of analysis (COA) and learn what to ask when the numbers differ." />
+  <meta property="og:site_name" content="PROTOKOL X" />
+  <meta property="og:image" content="https://www.protokolx.com/assets/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Right Lab, Wrong Lot? Check the Number on the Vial | PROTOKOL X" />
+  <meta name="twitter:description" content="Check the lot number on a vial against its certificate of analysis (COA) and learn what to ask when the numbers differ." />
+  <meta name="twitter:image" content="https://www.protokolx.com/assets/og-default.png" />
+  <link rel="stylesheet" href="/css/affiliate-conversions.css" />
+  <script src="/js/affiliate-conversions.js" defer></script>
+  <link rel="stylesheet" href="/css/site-navigation.css" />
+<style>
+article table{width:100%;border-collapse:collapse;font-size:1rem}
+article td,article th{padding:.75rem .5rem;border-bottom:1px solid var(--border);text-align:left;overflow-wrap:anywhere}
+article th{color:var(--gold)}
+article caption{text-align:left;color:var(--blue-soft);padding:.5rem 0}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="PROTOKOL X home"><span class="brand-mark">X</span><span class="brand-name">PROTOKOL <span>X</span></span></a>
+    <!-- shared-site-nav:start -->
+<nav class="px-site-nav" aria-label="Primary navigation">
+  <div class="px-nav-primary">
+      <a href="/">Home</a>
+      <a href="/vendors/">Vendors</a>
+      <a href="/trust-index.html">Trust Index</a>
+      <a href="/calculator/">Calculator</a>
+      <a href="/tracker/">Tracker</a>
+      <a href="/supplies.html">Supplies</a>
+      <a href="/education.html">Education</a>
+  </div>
+  <a class="px-nav-search" href="/search.html">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    Search
+  </a>
+  <details class="px-nav-more">
+    <summary>More</summary>
+    <div class="px-nav-secondary">
+      <a href="/systems.html">Systems Blueprint</a>
+      <a href="/#research-pathway">Research Pathway</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about.html">About</a>
+      <a href="mailto:info@protokolx.com">Contact</a>
+      <a href="/legal.html">Legal</a>
+    </div>
+  </details>
+</nav>
+<!-- shared-site-nav:end -->
+    <div class="status">PrepTech</div>
+  </div>
+</header>
+
+<article>
+  <header>
+    <p>PREPTECH &nbsp; / &nbsp; RESEARCH LITERACY &nbsp; / &nbsp; 2 MIN READ</p>
+    <h1>Right Lab, Wrong Lot? Check the Number on the Vial</h1>
+    <p>Published December 15, 2026</p>
+    <blockquote><p><strong>BLUF</strong> A genuine certificate of analysis (COA) can belong to a different lot. Check the label against the report before relying on the results.</p></blockquote>
+  </header>
+  <section>
+    <p>You scan the QR code on a vial. The lab’s website opens. The report is genuine. The product name matches. Then you look at the lot number.</p>
+    <p>The vial says <b>AX-2417</b>. The report says <b>AX-2471</b>.</p>
+    <p>Would you file that report under AX-2417? I wouldn’t.</p></section>
+  <section>
+    <h2>What did you actually verify?</h2>
+    <p>In this fictional example, you verified that the lab issued a report for a sample identified as AX-2471. You still need an explanation for the two numbers. It could be a transposed digit, a link to an older report or two companies using different numbering systems. The label alone won’t tell you which.</p>
+    <p>A laboratory’s report number identifies a document. Its sample ID identifies the sample in its system. The vendor may use a separate lot number. Look for a field labeled “client sample ID,” “batch” or “lot” before deciding you have a mismatch.</p></section>
+  <section>
+    <h2>Ask one specific question</h2>
+    <blockquote><p>“Can you send me the lab’s verification link for lot AX-2417? The QR code on the label opens a report listing AX-2471. If those numbers refer to the same batch, please send the record that connects them.”</p></blockquote>
+    <p>Include a clear photo of the lot label. Crop out your name, address and any unrelated order information.</p></section>
+  <section>
+    <h2>Keep the original</h2>
+    <p>Save the original report, the date you accessed it and a photo of the label together. If the vendor sends a corrected report, save that copy separately. Note what changed and whether you could verify the revision with the issuing lab.</p>
+    <p>If the vendor replies, “We test every batch,” the question is still open. Mark the lot as unverified. A mismatch by itself doesn’t establish fraud, and a matching number doesn’t establish what’s inside every vial.</p></section>
+  <section>
+    <h2>What a match buys you</h2>
+    <p>A documented match gives you a reason to associate that report with that lot. Now read what the lab actually measured. If the only result shown is chromatographic purity, you still don’t have a measured fill quantity or a sterility result.</p>
+    <p>Start with the lot number. It takes a few seconds and can save you twenty minutes studying a report for somebody else’s sample.</p>
+    <p><strong>Verify then Trust.</strong></p>
+  </section>
+  <hr>
+  <footer>
+    <h3>Continue your research</h3>
+    <ul>
+      <li><a href="/blog/how-to-read-peptide-coa.html">How to Read a Peptide COA</a></li>
+      <li><a href="/trust-index.html">Protokol X Vendor Trust Index</a></li>
+      <li><a href="/education.html">Research Education Center</a></li>
+      <li><a href="/blog/verify-laboratory-accreditation.html">The Lab Is Accredited. But Is the Test?</a></li>
+    </ul>
+    <p><em>For research and educational purposes only. Protokol X may earn commissions from qualifying purchases through affiliate links.</em></p>
+  </footer>
+</article>
+</body>
+</html>
