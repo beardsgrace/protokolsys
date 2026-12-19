@@ -586,6 +586,11 @@
     .ion-sale-head h2 { margin: 0; font-size: 1.15rem; }
     .ion-sale-head button { min-width: 44px; min-height: 44px; border: 1px solid #287aab; border-radius: 6px; background: transparent; color: inherit; font-size: 1.5rem; cursor: pointer; }
     .ion-sale img { display: block; width: 100%; height: auto; }
+    .ion-sale-offer { padding: 24px 16px; text-align: center; background: radial-gradient(ellipse at top, #16344a, #071018 75%); border-top: 1px solid #287aab; border-bottom: 1px solid #287aab; }
+    .ion-sale-offer img { width: min(220px, 75%); margin: 0 auto 18px; }
+    .ion-sale-offer strong { display: block; font-size: clamp(1.7rem, 7vw, 3.2rem); line-height: 1.12; letter-spacing: .035em; color: #f2f7ff; }
+    .ion-sale-offer strong span { color: #77d5ff; }
+    .ion-sale-offer p { margin: 14px 0 0; color: #e4effb; font-weight: 600; }
     .ion-sale-details { padding: 16px; text-align: center; }
   </style>
   <link rel="stylesheet" href="/css/affiliate-conversions.css" />
@@ -785,28 +790,32 @@
   </main>
 
   <footer>PROTOKOL X - ION Peptide vendor trust profile - Updated November 13, 2026</footer>
-  <dialog class="ion-sale" id="ion-december-sale" aria-labelledby="ion-sale-title">
+  <dialog class="ion-sale" id="ion-weekend-sale" aria-labelledby="ion-sale-title">
     <div class="ion-sale-head">
-      <h2 id="ion-sale-title">ION December Sale</h2>
-      <form method="dialog"><button type="submit" aria-label="Close December sale offer" autofocus>×</button></form>
+      <h2 id="ion-sale-title">ION Weekend Sale</h2>
+      <form method="dialog"><button type="submit" aria-label="Close weekend sale offer" autofocus>×</button></form>
     </div>
-    <a href="https://ionpeptide.com/?ref=mikeyb7189" target="_blank" rel="noopener sponsored" data-ga-event="vendor_click_ion" data-ga-vendor="ION Peptide" aria-label="Shop ION December Sale (opens in a new tab)">
-      <img data-src="/assets/vendors/ion-december-flyer-2026.png" width="1254" height="1254" alt="ION December Sale: 40% off sitewide, extra 17% off with code mikeyb7189, and extra 5% off with ACH. Discounts applied sequentially; bulk discounts excluded. For laboratory research only.">
-    </a>
+    <div class="ion-sale-offer">
+      <img src="/assets/vendors/ion-banner.png" alt="ION Peptide" loading="lazy">
+      <strong>BUY 2,<br><span>GET 1 FREE</span></strong>
+      <p>Ends Sunday, December 20 at 11:59 PM EST</p>
+    </div>
     <div class="ion-sale-details">
-      <p><strong>Extra 17% off with code mikeyb7189</strong></p>
-      <p>For laboratory research use only. Confirm the final discount at checkout.</p>
+      <p><strong>Use code MIKEYB7189 for 17% referral savings.</strong></p>
+      <p>For laboratory research use only. Confirm offer eligibility and final savings at checkout.</p>
       <a class="cta" href="https://ionpeptide.com/?ref=mikeyb7189" target="_blank" rel="noopener sponsored" data-ga-event="vendor_click_ion" data-ga-vendor="ION Peptide">Shop ION</a>
       <p class="note">PROTOKOL X may earn a commission through this affiliate link.</p>
     </div>
   </dialog>
   <script>
     (() => {
-      const dialog = document.getElementById('ion-december-sale');
+      const dialog = document.getElementById('ion-weekend-sale');
       if (typeof dialog.showModal !== 'function') return;
-      const startsAt = Date.parse('2026-12-11T00:00:00-08:00');
-      if (Date.now() < startsAt) return;
-      const campaignKey = 'px-ion-december-flyer-2026-dismissed';
+      const startsAt = Date.parse('2026-12-19T00:00:00-05:00');
+      const endsAt = Date.parse('2026-12-21T00:00:00-05:00');
+      const now = Date.now();
+      if (now < startsAt || now >= endsAt) return;
+      const campaignKey = 'px-ion-weekend-b2g1-2026-12-20-dismissed';
       try {
         if (sessionStorage.getItem(campaignKey)) return;
       } catch {
@@ -827,9 +836,16 @@
           dialog.close();
         }
       });
-      const flyer = dialog.querySelector('img[data-src]');
-      flyer.src = flyer.dataset.src;
       dialog.showModal();
+      const expireOffer = () => {
+        if (Date.now() >= endsAt && dialog.open) dialog.close();
+      };
+      const expirationTimer = setTimeout(expireOffer, Math.max(0, endsAt - Date.now()));
+      document.addEventListener('visibilitychange', expireOffer);
+      dialog.addEventListener('close', () => {
+        clearTimeout(expirationTimer);
+        document.removeEventListener('visibilitychange', expireOffer);
+      }, { once: true });
     })();
   </script>
   <script>
