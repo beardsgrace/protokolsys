@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://www.protokolx.com/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -396,6 +396,12 @@
   <url>
     <loc>https://www.protokolx.com/blog/preptech-match-the-lot.html</loc>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://www.protokolx.com/blog/hhs-interim-peptide-policy-explained.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.78</priority>
   </url>
 </urlset>
 
