@@ -596,7 +596,7 @@
         <header><h1>PROTOKOL X Calculator Report</h1><div class="meta">Exported ${escapeHtml(exportedAt)}</div></header>
         ${rows}
         <div class="disclaimer">This report is for arithmetic and personal record keeping only. It does not provide medical advice, dosing guidance, treatment recommendations, sterility verification, or safety instructions.</div>
-      <nav class="wc-policy-nav" aria-label="Privacy and accessibility"><a href="/legal.html#privacy">Privacy Policy</a><a href="/legal.html#legal">Terms of Use</a><a href="/legal.html#affiliate">Affiliate Disclosure</a><a href="/legal.html#accessibility">Accessibility</a><a href="mailto:info@protokolx.com">Contact</a><button type="button" data-wc-settings>Privacy choices</button></nav>
+      
 </body></html>`;
     }
     function importData(file) {
@@ -617,5 +617,6 @@
       return String(value || '').replace(/[&<>"']/g, ch => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[ch]));
     }
   </script>
+<nav class="wc-policy-nav" aria-label="Privacy and accessibility"><a href="/legal.html#privacy">Privacy Policy</a><a href="/legal.html#legal">Terms of Use</a><a href="/legal.html#affiliate">Affiliate Disclosure</a><a href="/legal.html#accessibility">Accessibility</a><a href="mailto:info@protokolx.com">Contact</a><button type="button" data-wc-settings>Privacy choices</button></nav>
 </body>
 </html>

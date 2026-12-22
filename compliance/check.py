@@ -28,6 +28,8 @@ issues=[]; checked=0
 for path in sorted(root.rglob('*.html')):
     if any(x in path.parts for x in ('.git','node_modules','_site','dist')): continue
     raw=path.read_text(encoding='utf-8',errors='replace')
+    # Exact, non-content Search Console verification token; preserve it byte-for-byte.
+    if re.fullmatch(r'google-site-verification: '+re.escape(path.name),raw.strip()) and re.fullmatch(r'google[0-9a-f]+\.html',path.name): continue
     p=Page()
     try: p.feed(raw)
     except Exception as exc: issues.append((path, f'parse: {exc}')); continue
