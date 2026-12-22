@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GHVBPQ6KQ4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GHVBPQ6KQ4');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Third-Party Tested. But Who Selected the Sample? | PROTOKOL X</title>
+  <meta name="description" content="One batch, 1,000 units and one lab report. Learn how sample selection affects what a certificate of analysis can tell you about the rest of the lot." />
+  <link rel="canonical" href="https://www.protokolx.com/blog/preptech-who-selected-the-sample.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root{--black:#020406;--border:rgba(0,168,255,.22);--blue:#00a8ff;--blue-soft:#67caff;--gold:#ffaa00;--text:#b8ccd8;--hi:#eef8ff;--mono:'Share Tech Mono',monospace;--cond:'Barlow Condensed',sans-serif;--body:'Barlow',sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;color:var(--text);font-family:var(--body);line-height:1.72;background:radial-gradient(circle at 50% -12%,rgba(0,168,255,.24),transparent 34%),radial-gradient(circle at 82% 18%,rgba(0,168,255,.13),transparent 28%),linear-gradient(180deg,#020406 0%,#071019 48%,#020406 100%);overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(circle,rgba(0,168,255,.13) 1px,transparent 1.4px),linear-gradient(rgba(0,168,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,168,255,.035) 1px,transparent 1px);background-size:120px 120px,42px 42px,42px 42px;opacity:.18;mask-image:radial-gradient(ellipse at center,black 18%,rgba(0,0,0,.72) 62%,transparent 100%)}
+    a{color:var(--blue-soft);text-decoration-thickness:1px;text-underline-offset:.22em}
+    .site-header{position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(0,168,255,.2);background:rgba(2,4,6,.9);backdrop-filter:blur(14px)}
+    .header-inner{width:min(1440px,100%);margin:0 auto;padding:10px clamp(12px,2vw,26px);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center}
+    .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none}.brand-mark{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--blue);color:var(--hi);font-family:var(--cond);font-weight:900;font-size:24px;box-shadow:0 0 18px rgba(0,168,255,.28);background:rgba(0,168,255,.08)}.brand-name{font-family:var(--cond);font-weight:900;color:var(--hi);letter-spacing:.18em;font-size:22px;text-transform:uppercase;white-space:nowrap}.brand-name span{color:var(--blue)}
+    .tabs{display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:5px 0}.tabs::-webkit-scrollbar{display:none}.tab{flex:0 0 auto;padding:8px 10px;border:1px solid rgba(0,168,255,.22);color:var(--text);text-decoration:none;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,168,255,.045)}.tab:hover,.tab:focus-visible,.tab.active{border-color:var(--blue);color:var(--hi);outline:none}
+    .status{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid rgba(255,170,0,.35);color:var(--gold);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;background:rgba(255,170,0,.05)}.status:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px rgba(255,170,0,.8)}
+    article{position:relative;z-index:1;width:min(1120px,calc(100% - 28px));margin:0 auto;padding:clamp(18px,3vw,42px) 0 38px}
+    article>header{max-width:960px;margin:0 auto 18px;padding:clamp(28px,5vw,62px);border:1px solid var(--border);background:radial-gradient(circle at 82% 18%,rgba(0,168,255,.22),transparent 31%),linear-gradient(135deg,rgba(0,168,255,.09),rgba(5,10,16,.94) 52%,rgba(2,4,6,.98));box-shadow:0 26px 80px rgba(0,0,0,.38);overflow:hidden}
+    article>header>p:first-child{margin:0 0 18px;color:rgba(103,202,255,.72);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    h1,h2,h3{font-family:var(--cond);color:var(--hi);text-transform:uppercase;letter-spacing:.045em}h1{max-width:850px;margin:0;font-size:clamp(52px,8vw,104px);line-height:.88}h2{margin:0 0 18px;font-size:clamp(30px,4.5vw,54px);line-height:.95}h3{margin:24px 0 6px;color:var(--blue-soft);font-size:24px;line-height:1}
+    p,li{font-size:18px}blockquote{margin:28px 0 0;padding:18px 20px;border:1px solid rgba(255,170,0,.28);border-left:4px solid var(--gold);background:rgba(255,170,0,.055);color:rgba(238,248,255,.82)}blockquote:before{content:"Research Notice";display:block;margin-bottom:8px;color:var(--gold);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    hr{width:min(850px,100%);border:0;border-top:1px solid rgba(0,168,255,.14);margin:22px auto}
+    section{position:relative;width:min(850px,100%);margin:0 auto;padding:clamp(22px,4vw,38px);border:1px solid rgba(0,168,255,.16);background:linear-gradient(145deg,rgba(0,168,255,.055),rgba(5,10,16,.9) 42%,rgba(2,4,6,.96));box-shadow:0 18px 50px rgba(0,0,0,.26);overflow:hidden}section:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 92% 6%,rgba(0,168,255,.12),transparent 30%);opacity:.8}section>*{position:relative;z-index:1}
+    .coa-reference-card{width:min(980px,100%);border-color:rgba(0,168,255,.26);background:linear-gradient(145deg,rgba(0,168,255,.08),rgba(5,10,16,.94) 42%,rgba(2,4,6,.98));box-shadow:0 24px 70px rgba(0,0,0,.38)}
+    .coa-reference-card .visual-frame{margin-top:22px;padding:12px;border:1px solid rgba(0,168,255,.34);border-radius:12px;background:rgba(0,0,0,.28);box-shadow:0 0 34px rgba(0,168,255,.14),0 24px 70px rgba(0,0,0,.32)}
+    .coa-reference-card img{display:block;width:100%;max-width:100%;height:auto;margin:0 auto;border-radius:9px}.coa-reference-card figcaption{margin-top:12px;color:rgba(184,204,216,.78);font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-align:center}
+    footer{width:min(960px,100%);margin:0 auto;padding:8px 0 40px}footer>p{width:min(850px,100%);margin:0 auto 24px;color:rgba(184,204,216,.68);font-size:15px}footer h3{width:min(850px,100%);margin:0 auto 14px;color:var(--gold);font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}footer ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}footer li{margin:0;font-size:16px}footer li a{display:block;min-height:86px;padding:16px;border:1px solid rgba(0,168,255,.18);background:rgba(5,10,16,.64);color:var(--text);text-decoration:none;transition:transform 200ms ease,border-color 200ms ease,box-shadow 200ms ease}footer li a:hover,footer li a:focus-visible{transform:translateY(-3px);border-color:rgba(0,168,255,.56);color:var(--hi);box-shadow:0 0 24px rgba(0,168,255,.14);outline:none}
+    @media(max-width:760px){.header-inner{grid-template-columns:1fr auto;gap:8px;padding:8px 10px}.tabs{grid-column:1/-1;order:3}.status{display:none}article{width:min(100% - 18px,1120px)}article>header,section{padding:20px}p,li{font-size:17px}footer ul{grid-template-columns:1fr}.brand-name{font-size:18px;letter-spacing:.12em}}
+  </style>
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.protokolx.com/blog/preptech-who-selected-the-sample.html" />
+  <meta property="og:title" content="Third-Party Tested. But Who Selected the Sample? | PROTOKOL X" />
+  <meta property="og:description" content="One batch, 1,000 units and one lab report. Learn how sample selection affects what a certificate of analysis can tell you about the rest of the lot." />
+  <meta property="og:site_name" content="PROTOKOL X" />
+  <meta property="og:image" content="https://www.protokolx.com/assets/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Third-Party Tested. But Who Selected the Sample? | PROTOKOL X" />
+  <meta name="twitter:description" content="One batch, 1,000 units and one lab report. Learn how sample selection affects what a certificate of analysis can tell you about the rest of the lot." />
+  <meta name="twitter:image" content="https://www.protokolx.com/assets/og-default.png" />
+  <link rel="stylesheet" href="/css/affiliate-conversions.css" />
+  <script src="/js/affiliate-conversions.js" defer></script>
+  <link rel="stylesheet" href="/css/site-navigation.css" />
+<style>
+article table{width:100%;border-collapse:collapse;font-size:1rem}
+article td,article th{padding:.75rem .5rem;border-bottom:1px solid var(--border);text-align:left;overflow-wrap:anywhere}
+article th{color:var(--gold)}
+article caption{text-align:left;color:var(--blue-soft);padding:.5rem 0}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="PROTOKOL X home"><span class="brand-mark">X</span><span class="brand-name">PROTOKOL <span>X</span></span></a>
+    <!-- shared-site-nav:start -->
+<nav class="px-site-nav" aria-label="Primary navigation">
+  <div class="px-nav-primary">
+      <a href="/">Home</a>
+      <a href="/vendors/">Vendors</a>
+      <a href="/trust-index.html">Trust Index</a>
+      <a href="/calculator/">Calculator</a>
+      <a href="/tracker/">Tracker</a>
+      <a href="/supplies.html">Supplies</a>
+      <a href="/education.html">Education</a>
+  </div>
+  <a class="px-nav-search" href="/search.html">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    Search
+  </a>
+  <details class="px-nav-more">
+    <summary>More</summary>
+    <div class="px-nav-secondary">
+      <a href="/systems.html">Systems Blueprint</a>
+      <a href="/#research-pathway">Research Pathway</a>
+      <a href="/blog/">Blog</a>
+      <a href="/about.html">About</a>
+      <a href="mailto:info@protokolx.com">Contact</a>
+      <a href="/legal.html">Legal</a>
+    </div>
+  </details>
+</nav>
+<!-- shared-site-nav:end -->
+    <div class="status">PrepTech</div>
+  </div>
+</header>
+
+<article>
+  <header>
+    <p>PREPTECH &nbsp; / &nbsp; RESEARCH FUNDAMENTALS &nbsp; / &nbsp; 3 MIN READ</p>
+    <h1>Third-Party Tested. But Who Selected the Sample?</h1>
+    <p>December 21, 2026</p>
+    <blockquote><p><strong>BLUF</strong> An independent laboratory can test a sample the vendor picked. How much that result tells you about the rest of the batch depends in part on how the sample was selected.</p></blockquote>
+  </header>
+  <section>
+    <h2>What about the other 999?</h2>
+    <p>Let’s say a company produces 1,000 units. Somebody takes one off the line, boxes it up and sends it to an independent lab.</p>
+    <p>You pull up the certificate of analysis (COA) on the lab’s website. The report is authentic. The lot number matches. The result is within the stated limits.</p>
+    <p>So far, so good. Now tell me how that one unit got into the box.</p>
+    <p>Was it the first one within reach? Was it drawn at random from all 1,000? Or did the lab receive several units from different points in the run and issue one report covering all of them?</p>
+    <p>That last possibility is worth keeping in mind. Counting PDFs won’t tell you how many units were examined. Look for the sample IDs and read what the lab says it received.</p>
+  </section>
+  <section>
+    <h2>Who picked it, and how?</h2>
+    <p>Imagine an outside inspector walks into a warehouse and takes the nearest carton off the front pallet. The inspector is independent. The cartons at the back never had a chance of being picked.</p>
+    <p>Now imagine a company employee uses a documented random draw from a list of every unit in the lot. The company handled selection, but the records give you a way to evaluate how it was done.</p>
+    <p>I’d want both pieces of information. Who made the selection? And what was eligible to be selected?</p>
+    <table>
+      <caption>What to look for in the paperwork</caption>
+      <thead><tr><th scope="col">Record</th><th scope="col">Question it can answer</th></tr></thead>
+      <tbody>
+        <tr><td>Lab report</td><td>What did the lab measure in the sample it received?</td></tr>
+        <tr><td>Sampling record</td><td>Who picked the units, how many, and from which parts of the lot?</td></tr>
+        <tr><td>Lot and sample IDs</td><td>Can I connect the items listed in both records?</td></tr>
+        <tr><td>Chain of custody</td><td>Who handled the sample between collection and receipt?</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h2>Three results can still mean one sample</h2>
+    <p>Suppose a report lists three measurements. If the lab measured the same prepared sample three times, the results can tell you something about how consistently the lab measured it. You still have one unit from the production run.</p>
+    <p>If the lab tested three separate units and reported each result individually, you can compare those units. Whether that’s enough to support a claim about all 1,000 depends on the sampling plan, the variation across the lot and the question being asked.</p>
+    <p>The <a href="https://www.eurachem.org/index.php/publications/guides/musamp">Eurachem guide to sampling uncertainty</a> explains why the way material is collected matters when you want to draw conclusions about a larger batch.</p>
+  </section>
+  <section>
+    <h2>What I’d ask the vendor</h2>
+    <blockquote><p>“I’m looking at report [number] for lot [number]. Who selected the sample, how many separate units were submitted, and how were they chosen? If more than one was submitted, were they tested individually or combined?”</p></blockquote>
+    <p>If the answer is simply “We use an independent lab,” I’d follow up with one question. “Understood. Who picked what went into the box?”</p>
+    <p>A missing sampling record leaves a question open. It doesn’t establish that anybody cherry-picked a sample. I’d record exactly what I could verify and leave the rest marked unknown.</p>
+    <p><strong>Assess. Decide. Act.</strong><br>Verify then Trust.</p>
+  </section>
+  <footer>
+    <h3>Continue your research</h3>
+    <ul>
+      <li><a href="/blog/how-to-read-peptide-coa.html">How to Read a Peptide COA</a></li>
+      <li><a href="/blog/preptech-match-the-lot.html">Right Lab, Wrong Lot? Check the Number on the Vial</a></li>
+      <li><a href="/blog/verify-laboratory-accreditation.html">The Lab Is Accredited. But Is the Test?</a></li>
+    </ul>
+    <p><em>For research and educational purposes only. Protokol X may earn commissions from qualifying purchases through affiliate links.</em></p>
+  </footer>
+</article>
+</body>
+</html>
