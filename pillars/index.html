@@ -1,23 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GHVBPQ6KQ4"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-GHVBPQ6KQ4');
-  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PROTOKOL X Pillars | PROTOKOL X</title>
   <meta name="description" content="The PROTOKOL X Peptide Pillars Framework — 3 Main Pillars, 13 Foundation Categories, 38 compounds. Navigate the research compound library by biological system and research domain." />
   <meta name="keywords" content="peptide pillars, peptide framework, BPC-157, TB-500, peptide research, body mind longevity, PE-22-28, protokol x" />
   <link rel="canonical" href="https://www.protokolx.com/pillars/" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -505,8 +494,12 @@ body::before {
   <meta name="twitter:description" content="The PROTOKOL X Peptide Pillars Framework — 3 Main Pillars, 13 Foundation Categories, 38 compounds. Navigate the research compound library by biological system and research domain." />
   <meta name="twitter:image" content="https://www.protokolx.com/assets/og-default.png" />
 <link rel="stylesheet" href="/css/site-navigation.css" />
+<link rel="stylesheet" href="/compliance/site-compliance.css?v=1">
+<script defer src="/compliance/site-compliance.js?v=1" data-brand="px"></script>
 </head>
 <body>
+<a class="wc-skip" href="#wc-main-content">Skip to content</a>
+
 <!-- shared-site-nav:start -->
 <nav class="px-site-nav" aria-label="Primary navigation">
   <div class="px-nav-primary">
@@ -538,11 +531,11 @@ body::before {
 <a class="site-home" href="/">PROTOKOL X</a>
 <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light mode">🌙</button>
 
-<div class="page-wrapper">
+<div class="page-wrapper" role="main">
 
   <!-- Page Header -->
   <div class="page-header">
-    <h1>PROTOKOL X Pillars</h1>
+    <h1 id="wc-main-content" tabindex="-1">PROTOKOL X Pillars</h1>
     <div class="sub">3 Main Pillars &nbsp;/&nbsp; 13 Foundation Pillars &nbsp;/&nbsp; Full Compound Library</div>
     <a class="standalone-btn" href="https://pillarsv6.netlify.app/" target="_blank" rel="noopener noreferrer">
       Open Standalone App →
@@ -574,7 +567,7 @@ body::before {
   <!-- Search -->
   <div class="search-wrap">
     <span class="search-icon">&#128269;</span>
-    <input id="searchInput" class="search-input" type="text" placeholder="Search compounds..." autocomplete="off" />
+    <input id="searchInput" class="search-input" type="text" placeholder="Search compounds..." autocomplete="off" / aria-label="Search research topics">
   </div>
 
   <!-- Pillars -->
@@ -956,5 +949,6 @@ if (toggle) {
   });
 }
 </script>
+<nav class="wc-policy-nav" aria-label="Privacy and accessibility"><a href="/legal.html#privacy">Privacy Policy</a><a href="/legal.html#legal">Terms of Use</a><a href="/legal.html#affiliate">Affiliate Disclosure</a><a href="/legal.html#accessibility">Accessibility</a><a href="mailto:info@protokolx.com">Contact</a><button type="button" data-wc-settings>Privacy choices</button></nav>
 </body>
 </html>

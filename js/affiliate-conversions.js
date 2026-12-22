@@ -16,17 +16,7 @@
       p.indexOf("/blog/") === 0 ? "article" :
       p.indexOf("trust-index") !== -1 ? "trust_index" : "vendor_profile";
   }
-  function track(name, node, vendor) {
-    if (typeof window.gtag !== "function") return;
-    var context = node.closest("[data-px-vendor]");
-    vendor = vendor || (context && context.dataset.pxVendor) || "all";
-    window.gtag("event", name, {
-      vendor: vendor,
-      placement: node.dataset.pxPlacement || (context && context.dataset.pxPlacement) || "vendor_profile",
-      page_type: pageType(),
-      offer_type: node.dataset.pxOffer || (context && context.dataset.pxOffer) || offers[vendor] || "none"
-    });
-  }
+  function track() { /* Paused pending privacy review. */ }
   function fallbackCopy(text) {
     var active = document.activeElement;
     var selection = window.getSelection();

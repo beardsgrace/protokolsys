@@ -6,9 +6,6 @@
   <title>Protocol X Nutrition Calculator | PROTOKOL X</title>
   <meta name="description" content="A PROTOKOL X education utility for estimating calories, protein, fat, and carbohydrate targets using structured intake calculations." />
   <meta name="theme-color" content="#020712" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700;800&family=Barlow+Condensed:wght@700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #020712;
@@ -335,8 +332,12 @@
   <meta name="twitter:title" content="Protocol X Nutrition Calculator | PROTOKOL X" />
   <meta name="twitter:description" content="A PROTOKOL X education utility for estimating calories, protein, fat, and carbohydrate targets using structured intake calculations." />
   <meta name="twitter:image" content="https://www.protokolx.com/assets/og-default.png" />
+<link rel="stylesheet" href="/compliance/site-compliance.css?v=1">
+<script defer src="/compliance/site-compliance.js?v=1" data-brand="px"></script>
 </head>
 <body>
+<a class="wc-skip" href="#wc-main-content">Skip to content</a>
+
   <main class="shell">
     <div class="topbar">
       <a class="brand" href="/" aria-label="PROTOKOL X home"><span class="mark">X</span><span>PROTOKOL X</span></a>
@@ -345,13 +346,13 @@
 
     <section class="hero">
       <p class="eyebrow">PROTOKOL X Utility</p>
-      <h1>Protocol X Nutrition Calculator</h1>
+      <h1 id="wc-main-content" tabindex="-1">Protocol X Nutrition Calculator</h1>
       <p class="lead">Calculate calorie targets, protein requirements, and macro estimates based on your mission.</p>
       <p class="lead">Estimate baseline energy needs and macro targets using a structured intake framework. This tool is intended for educational planning and personal organization only.</p>
     </section>
 
     <section class="utility-grid" aria-label="Protein and caloric intake calculator">
-      <form class="card" id="intakeForm" novalidate>
+      <form class="card" id="intakeForm" novalidate><p class="wc-privacy-note">Inputs are used to calculate estimates in your browser; no optional analytics is loaded here. Avoid identifying or sensitive details. <a href="/legal.html#privacy">Privacy policy</a>.</p>
         <p class="section-label">1. Assess</p>
         <div class="form-grid">
           <div class="field">
@@ -664,5 +665,6 @@
 
     new ProteinCalorieCalculator(document);
   </script>
+<nav class="wc-policy-nav" aria-label="Privacy and accessibility"><a href="/legal.html#privacy">Privacy Policy</a><a href="/legal.html#legal">Terms of Use</a><a href="/legal.html#affiliate">Affiliate Disclosure</a><a href="/legal.html#accessibility">Accessibility</a><a href="mailto:info@protokolx.com">Contact</a><button type="button" data-wc-settings>Privacy choices</button></nav>
 </body>
 </html>

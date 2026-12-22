@@ -1,0 +1,9 @@
+# Compliance register — Protokol X
+2026-12-21 initial remediation. This is a dated working register, not a certification.
+- Technical: consent controls and visible policy links on discovered content pages; optional GA and affiliate event telemetry paused pending data-flow/legal review; third-party font requests removed (fallback typefaces). Retain source evidence of linked apps' practices; verify network behavior after deployment.
+- Newsletter: explicit subscription checkbox and Brevo recipient notice; native form submission, no external script loaded on page visit. Test real confirmation with an authorized test address; verify unsubscribe and service retention.
+- Accessibility: skip links, main landmarks, focus controls and policy/contact links; automated static check plus manual screen reader, keyboard, contrast, mobile reflow and dialogs still needed.
+- Commercial claims: paid-link notices; expired 11/26–11/30 and 12/18–12/20 promo removed; fitness campaign held pending review. Existing vendor scores and terms are historical editorial content subject to verification; do not add or renew offers before documentation. Record vendor, claim, source date, batch, method, independent evidence, expiry, and reviewer.
+- Assets: Google Fonts remote imports removed. Verify exact license of fonts before self-hosting; vendor logos/banners, illustrations and promotional media require written permission, license or documented permitted use. Record each source/owner and rights. Do not approve undocumented new assets.
+- Separate apps: protokolx-calc, protokolx-tracker2, pillarsv6 on Netlify require separate source/deployment and privacy/security review. Do not overwrite saved records.
+- Counsel: affiliate relationship, research-use marketing, health-related data laws, telehealth referral structure, California/privacy jurisdiction, provider contracts and liability. Do not assert legal compliance pending review.

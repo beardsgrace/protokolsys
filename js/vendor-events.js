@@ -283,30 +283,7 @@
     });
   }
 
-  function track(action, event) {
-    var payload = {
-      event_category: "Vendor Event Notice",
-      event_label: event.eventId,
-      vendor: event.vendor,
-      event_id: event.eventId
-    };
-
-    try {
-      if (typeof global.gtag === "function") {
-        global.gtag("event", "vendor_event_" + action, payload);
-        return;
-      }
-
-      if (Array.isArray(global.dataLayer)) {
-        global.dataLayer.push({
-          event: "vendor_event_" + action,
-          vendor_event: payload
-        });
-      }
-    } catch (error) {
-      // Analytics must never interfere with page behavior.
-    }
-  }
+  function track() { /* Paused pending privacy review. */ }
 
   function createElement(tagName, className, text) {
     var element = document.createElement(tagName);

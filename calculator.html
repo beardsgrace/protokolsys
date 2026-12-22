@@ -6,9 +6,6 @@
   <title>Free Peptide Calculator App | PROTOKOL X</title>
   <meta name="description" content="PROTOKOL X peptide calculator app with saved compounds, calculation history, notes, PDF reports, and JSON import/export.">
   <meta name="theme-color" content="#060A14" id="themeColor">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Barlow+Condensed:wght@600;700;900&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --blue:#00a8ff; --blue2:#67caff; --gold:#ffaa00; --green:#41f0a6;
@@ -164,8 +161,12 @@
   <meta name="twitter:description" content="PROTOKOL X peptide calculator app with saved compounds, calculation history, notes, PDF reports, and JSON import/export." />
   <meta name="twitter:image" content="https://www.protokolx.com/assets/og-default.png" />
 <link rel="stylesheet" href="/css/site-navigation.css" />
+<link rel="stylesheet" href="/compliance/site-compliance.css?v=1">
+<script defer src="/compliance/site-compliance.js?v=1" data-brand="px"></script>
 </head>
 <body>
+<a class="wc-skip" href="#wc-main-content">Skip to content</a>
+
 <!-- shared-site-nav:start -->
 <nav class="px-site-nav" aria-label="Primary navigation">
   <div class="px-nav-primary">
@@ -210,7 +211,7 @@
     <main>
       <section class="hero">
         <div class="eyebrow">Free Peptide Calculator App</div>
-        <h1>Calculator</h1>
+        <h1 id="wc-main-content" tabindex="-1">Calculator</h1>
         <p class="lead">Estimate concentration, draw volume, syringe units, and servings. Save compounds, notes, and calculations locally, then export JSON backups or PDF reports when needed.</p>
       </section>
 
@@ -226,7 +227,7 @@
           <section class="card">
             <h2>Inputs</h2>
             <div class="field">
-              <label for="compoundName">Compound Name</label>
+              <p class="wc-privacy-note">Calculations and saved notes are stored locally in this browser. Avoid sensitive identifying data. Exports are under your control; back up records before clearing storage. <a href="/legal.html#privacy">Privacy policy</a>.</p><label for="compoundName">Compound Name</label>
               <input id="compoundName" placeholder="Example: BPC-157">
             </div>
             <div class="two">
@@ -595,7 +596,8 @@
         <header><h1>PROTOKOL X Calculator Report</h1><div class="meta">Exported ${escapeHtml(exportedAt)}</div></header>
         ${rows}
         <div class="disclaimer">This report is for arithmetic and personal record keeping only. It does not provide medical advice, dosing guidance, treatment recommendations, sterility verification, or safety instructions.</div>
-      </body></html>`;
+      <nav class="wc-policy-nav" aria-label="Privacy and accessibility"><a href="/legal.html#privacy">Privacy Policy</a><a href="/legal.html#legal">Terms of Use</a><a href="/legal.html#affiliate">Affiliate Disclosure</a><a href="/legal.html#accessibility">Accessibility</a><a href="mailto:info@protokolx.com">Contact</a><button type="button" data-wc-settings>Privacy choices</button></nav>
+</body></html>`;
     }
     function importData(file) {
       if (!file) return;

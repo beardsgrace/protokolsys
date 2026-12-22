@@ -1,0 +1,30 @@
+/* Shared compliance controls; brand-neutral high-contrast, keyboard-operable. */
+.wc-skip{position:fixed!important;top:.5rem!important;left:.5rem!important;z-index:20000!important;transform:translateY(-200%);padding:.75rem 1rem;background:#fff;color:#111!important;font:700 16px/1.3 system-ui,sans-serif;text-decoration:underline}
+.wc-skip:focus{transform:none}
+.wc-main-target:focus{outline:3px solid #3a8aff;outline-offset:4px}
+.wc-policy-nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem 1rem;padding:1rem!important;background:#181b22;color:#fff!important;font:400 14px/1.5 system-ui,sans-serif;text-align:center}
+.wc-policy-nav a,.wc-policy-nav button{color:#fff!important;text-decoration:underline!important;background:none;border:none;font:inherit;padding:.3rem;cursor:pointer}
+.wc-policy-nav a:focus-visible,.wc-policy-nav button:focus-visible,.wc-consent button:focus-visible,.wc-chat:focus-visible,.wc-dialog button:focus-visible{outline:3px solid #ffbf47!important;outline-offset:3px}
+.wc-consent,.wc-dialog{box-sizing:border-box;max-width:min(620px,calc(100vw - 2rem));padding:1rem 1.25rem;background:#fff!important;color:#161616!important;border:2px solid #222;border-radius:12px;box-shadow:0 8px 32px #0005;font:400 15px/1.5 system-ui,sans-serif;text-align:left}
+.wc-consent{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);width:620px;z-index:16000}
+.wc-consent[hidden],.wc-chat[hidden]{display:none!important}
+.wc-consent h2,.wc-dialog h2{font:700 20px/1.3 system-ui,sans-serif;color:#161616!important;margin:0 0 .5rem;letter-spacing:normal;text-transform:none}
+.wc-consent p,.wc-dialog p{margin:.5rem 0;color:#161616!important;font:inherit}
+.wc-consent a,.wc-dialog a{color:#064d98!important;text-decoration:underline}
+.wc-choice{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.85rem}
+.wc-choice button,.wc-chat{border:2px solid #253047!important;background:#fff!important;color:#182134!important;border-radius:8px!important;padding:.65rem .9rem!important;min-height:44px;font:700 15px/1.3 system-ui,sans-serif;cursor:pointer;text-transform:none;letter-spacing:normal}
+.wc-choice button{flex:1 1 150px}
+.wc-dialog::backdrop{background:#0009}
+.wc-chat{position:fixed;bottom:1rem;right:1rem;z-index:1200;box-shadow:0 3px 12px #0004}
+.wc-disclosure{max-width:75rem;margin:1rem auto;padding:.85rem 1rem;border:1px solid currentColor;border-radius:6px;font:400 15px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+.wc-disclosure a{color:inherit;text-decoration:underline}
+.wc-ai-byline{margin:.5rem 0;font:400 14px/1.5 system-ui,sans-serif}
+.wc-privacy-note{margin:.6rem 0;font:400 14px/1.5 system-ui,sans-serif}
+.wc-privacy-note a{color:inherit;text-decoration:underline}
+.wc-status{font:400 14px/1.5 system-ui,sans-serif}
+@media(prefers-reduced-motion:reduce){.wc-consent,.wc-dialog,.wc-chat,.wc-policy-nav{animation:none!important;transition:none!important}}
+@media(max-width:480px){.wc-consent{bottom:.45rem;padding:.8rem;width:calc(100vw - .9rem);max-width:none}.wc-choice button{flex-basis:100%}.wc-chat{bottom:.5rem;right:.5rem}}
+
+.wc-paid-label{display:block;font:400 13px/1.35 system-ui,sans-serif;text-transform:none;letter-spacing:normal;margin-top:.3rem;color:inherit}
+.wc-photo-hold{display:block;padding:1rem;border:1px solid currentColor;border-radius:.3rem;text-align:center;font:400 14px/1.5 system-ui,sans-serif}
+:focus-visible{outline:3px solid #1680d9;outline-offset:3px}

@@ -1,14 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GHVBPQ6KQ4"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-GHVBPQ6KQ4');
-  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Protokol X Blog | Research, Verification & Education</title>
@@ -16,9 +8,6 @@
   <meta name="author" content="Mikey B" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
   <link rel="canonical" href="https://www.protokolx.com/blog/" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root{--black:#020406;--panel:#071018;--border:#162638;--blue:#00a8ff;--blue2:#67caff;--gold:#ffaa00;--text:#b8ccd8;--dim:#7893a3;--hi:#eef8ff;--mono:'Share Tech Mono',monospace;--cond:'Barlow Condensed',sans-serif;--body:'Barlow',sans-serif}
     *{box-sizing:border-box}
@@ -58,7 +47,6 @@
     @media(max-width:900px){.header-inner{grid-template-columns:1fr auto}.tabs{grid-column:1/-1;order:3}.article-grid{grid-template-columns:1fr}}
     @media(max-width:640px){.header-inner{gap:8px;padding:8px 10px}.brand-mark{width:32px;height:32px;font-size:21px}.brand-name{font-size:18px;letter-spacing:.12em}.status{display:none}main{padding:10px}.blog-hero{min-height:300px;padding:26px 14px}.tab{font-size:10px;padding:8px}.filters{padding:12px}.filter-chip{flex:1 1 calc(50% - 6px)}.button{width:100%}.article-card{min-height:280px;padding:18px}}
   </style>
-  <link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
   <link rel="stylesheet" href="../css/blog-subscribe.css">
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.protokolx.com/blog/" />
@@ -73,8 +61,12 @@
   <meta name="twitter:description" content="Protokol X blog articles on peptide research navigation, verification, COA literacy, metabolic signaling foundations, vendor trust signals, and education-first research resources." />
   <meta name="twitter:image" content="https://www.protokolx.com/assets/og-default.png" />
   <link rel="stylesheet" href="/css/site-navigation.css" />
+<link rel="stylesheet" href="/compliance/site-compliance.css?v=1">
+<script defer src="/compliance/site-compliance.js?v=1" data-brand="px"></script>
 </head>
 <body>
+<a class="wc-skip" href="#wc-main-content">Skip to content</a>
+
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="/" aria-label="Protokol X home"><span class="brand-mark">X</span><span class="brand-name">Protokol <span>X</span></span></a>
@@ -124,7 +116,7 @@
     <section class="blog-hero">
       <div class="hero-copy">
         <div class="kicker">Protokol X Research Archive</div>
-        <h1>Protokol X <span>Blog</span></h1>
+        <h1 id="wc-main-content" tabindex="-1">Protokol X <span>Blog</span></h1>
         <div class="hero-subtitle">Research &bull; Verification &bull; Systems</div>
         <p class="intro">Research navigation, verification literacy, systems education, and Open Brief Archive explainers for readers seeking clearer context.</p>
         <p><a class="button" href="/systems.html">Explore the Systems Blueprint</a></p>
@@ -521,7 +513,7 @@
                     </div>
                   </div>
                   <label class="entry__error entry__error--primary"></label>
-                  <label class="entry__specification">No spam. No hype. Just valuable information.</label>
+                  <p class="wc-privacy-note" id="newsletter-privacy">Your email address goes to Brevo to send the requested educational newsletter. Confirm by email and unsubscribe anytime. <a href="/legal.html#privacy">Privacy policy</a>.</p><label class="wc-privacy-note" for="newsletter-consent"><input id="newsletter-consent" type="checkbox" required aria-describedby="newsletter-privacy"> I agree to receive the PROTOKOL X educational newsletter.</label>
                 </div>
               </div>
               <div class="sib-form-block">
@@ -532,7 +524,7 @@
                   Subscribe
                 </button>
               </div>
-              <input type="text" name="email_address_check" value="" class="input--hidden">
+              <input aria-hidden="true" tabindex="-1" type="text" name="email_address_check" value="" class="input--hidden">
               <input type="hidden" name="locale" value="en">
             </form>
           </div>
@@ -583,7 +575,7 @@
     };
     var AUTOHIDE = Boolean(0);
   </script>
-  <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
+  
   <script>
     (function() {
       var popup = document.getElementById('px-subscribe-popup');
@@ -612,6 +604,7 @@
       });
     })();
   </script>
+<nav class="wc-policy-nav" aria-label="Privacy and accessibility"><a href="/legal.html#privacy">Privacy Policy</a><a href="/legal.html#legal">Terms of Use</a><a href="/legal.html#affiliate">Affiliate Disclosure</a><a href="/legal.html#accessibility">Accessibility</a><a href="mailto:info@protokolx.com">Contact</a><button type="button" data-wc-settings>Privacy choices</button></nav>
 </body>
 </html>
 
