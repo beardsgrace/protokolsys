@@ -9,105 +9,157 @@ html.px-home-promo-open body {
 }
 
 .px-home-promo {
-  position: fixed;
-  inset: 0;
-  z-index: 2147482500;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 18px;
+  border: 0;
+  background: transparent;
+  overflow: auto;
+}
+
+.px-home-promo[open] {
   display: grid;
   place-items: center;
-  padding: 18px;
+  animation: px-home-promo-in 180ms ease;
+}
+
+.px-home-promo::backdrop {
   background: rgba(1, 4, 8, 0.84);
-  opacity: 0;
-  visibility: hidden;
-  transition:
-    opacity 180ms ease,
-    visibility 180ms ease;
   backdrop-filter: blur(8px);
 }
 
-.px-home-promo.is-visible {
-  opacity: 1;
-  visibility: visible;
-}
-
+/* The width also follows the viewport height, so the whole flyer always fits. */
 .px-home-promo-panel {
   position: relative;
-  width: min(520px, 92vw);
-  max-height: calc(100dvh - 36px);
+  width: min(560px, 100%, calc((100vh - 38px) * 1226 / 1283));
+  width: min(560px, 100%, calc((100dvh - 38px) * 1226 / 1283));
   border: 1px solid rgba(255, 170, 0, 0.72);
-  background: #020711;
+  background: #020b3a;
   box-shadow:
     0 30px 90px rgba(0, 0, 0, 0.7),
     0 0 38px rgba(255, 170, 0, 0.18);
-  overflow: hidden;
-  transform: translateY(12px) scale(0.985);
-  transition: transform 180ms ease;
 }
 
-.px-home-promo.is-visible .px-home-promo-panel {
-  transform: translateY(0) scale(1);
+.px-home-promo-art {
+  position: relative;
+  overflow: hidden;
 }
 
 .px-home-promo-image {
   display: block;
   width: 100%;
-  max-height: calc(100dvh - 36px);
   height: auto;
-  object-fit: contain;
+}
+
+/* Sits over the yellow button in the artwork. */
+.px-home-promo-cta {
+  position: absolute;
+  top: 80.9%;
+  left: 8%;
+  width: 84.2%;
+  height: 10.4%;
+  border-radius: 10px;
+}
+
+.px-home-promo-cta:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.px-home-promo-cta:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: -1px;
+  box-shadow: 0 0 0 6px #020711;
 }
 
 .px-home-promo-close {
   position: absolute;
-  top: 10px;
-  right: 10px;
-  display: inline-grid;
-  width: 42px;
-  height: 42px;
+  top: 8px;
+  right: 8px;
+  z-index: 1;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  padding: 0;
   place-items: center;
-  border: 1px solid rgba(255, 170, 0, 0.72);
+  border: 1px solid #ffaa00;
   border-radius: 0;
-  background: rgba(2, 7, 17, 0.88);
+  background: rgba(2, 7, 17, 0.94);
   color: #ffaa00;
   font-family: "Share Tech Mono", "Courier New", monospace;
-  font-size: 22px;
+  font-size: 28px;
   line-height: 1;
   cursor: pointer;
-  box-shadow: 0 0 18px rgba(0, 0, 0, 0.45);
 }
 
-.px-home-promo-close:hover,
-.px-home-promo-close:focus-visible {
-  background: rgba(255, 170, 0, 0.14);
+.px-home-promo-close:hover {
+  background: #2b1d02;
   color: #fff7df;
-  outline: 2px solid transparent;
 }
 
-@media (max-width: 640px) {
+.px-home-promo-close:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Wide screens read the disclosures in the artwork; this copy serves screen readers. */
+.px-home-promo-disclosure {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* On phones the artwork's footer text would shrink to about 8px, so the same
+   words are shown as live text in place of that band. */
+@media (max-width: 640px) and (orientation: portrait) {
   .px-home-promo {
-    align-items: center;
     padding: 10px;
   }
 
   .px-home-promo-panel {
-    width: min(430px, 94vw);
-    max-height: calc(100dvh - 20px);
+    width: min(430px, 100%, calc((100vh - 112px) * 1226 / 1176));
+    width: min(430px, 100%, calc((100dvh - 112px) * 1226 / 1176));
   }
 
-  .px-home-promo-image {
-    max-height: calc(100dvh - 20px);
+  .px-home-promo-art {
+    aspect-ratio: 1226 / 1176;
   }
 
-  .px-home-promo-close {
-    top: 7px;
-    right: 7px;
-    width: 38px;
-    height: 38px;
-    font-size: 20px;
+  .px-home-promo-cta {
+    top: 88.3%;
+    height: 11.4%;
+  }
+
+  .px-home-promo-disclosure {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 9px 12px 11px;
+    clip-path: none;
+    color: #fff;
+    font: 600 12px/1.4 system-ui, sans-serif;
+    text-align: center;
+  }
+
+  .px-home-promo-disclosure p {
+    margin: 0;
+  }
+
+  .px-home-promo-disclosure p + p {
+    margin-top: 3px;
   }
 }
 
+@keyframes px-home-promo-in {
+  from { opacity: 0; }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .px-home-promo,
-  .px-home-promo-panel {
-    transition: none;
+  .px-home-promo[open] {
+    animation: none;
   }
 }
