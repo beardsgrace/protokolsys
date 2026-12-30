@@ -2,6 +2,9 @@
 Version 1.0 • Effective 2026-12-21 • Owner: Michael Beard
 Applies to Protokol X, Three Pillars Lux, all associated sites, tools, landing pages, and future brands. This is an operational publishing standard, not legal certification.
 
+## Owner authority and internal exceptions
+None of these internal compliance protocols supersede the explicit direction of Michael Beard, the owner. Michael may authorize exceptions to discretionary internal procedures, review requirements, and release gates for a specified change. Record any such exception and its scope; do not represent an exception as verification or legal certification. This owner-authority provision does not waive applicable law, binding external platform requirements, or mandatory safety constraints.
+
 ## Mandatory pre-publish gate
 - Inventory all data, local/session storage, cookies, analytics events, network calls, embedded services, forms, recipients, retention periods, and third-party transfers. Update the privacy notice to match actual behavior; link it conspicuously on every public page. State operator/contact, effective date, purposes, categories, disclosures, retention, rights/contact, tracking choices, and policy-change process.
 - No nonessential analytics, advertising pixels, chat or third-party embeds until separate informed opt-in or deliberate activation, as appropriate. Equal accept/reject choices; no implied consent; persistent preferences and easy withdrawal; respect Global Privacy Control and Do Not Track as practical protective defaults. Never send personal, health, search, form, or local-record data to analytics. No analytics on sensitive health/research, vendor, calculator or tracker pages until a specific documented privacy/legal review has approved the architecture. Verify browser requests and storage before consent, after reject, after accept, and after withdrawal. Never claim full anonymity.
