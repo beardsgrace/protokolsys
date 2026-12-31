@@ -2,13 +2,13 @@
 
 Date: November 13, 2026. Base commit: 0d4d0e72bd5ccaac225690b66f73e723bf53f997.
 Review branch: phase1/affiliate-conversion-optimization.
-Status: draft for review; no deployment or merge performed.
+Status: historical draft for review; no deployment or merge performed at the time. On 2026-12-31, a retired vendor's identifying references and links were removed; original audit evidence is preserved in Git history.
 
 ## Changes
 
 - Preserve existing dark background, cyan/amber palette, fonts, six value-ranked cards, AXON feature strip, and all original outbound URLs.
 - Add four code-copy controls: AXON, SwissChems, Petratide, Ramp. Codes come from repository profile/intelligence text, not user memories or inferred referral parameters.
-- Keep ION as referral activation because its profile explicitly says it uses a referral path rather than a typed coupon. Peptipura has no documented offer; retain Visit Vendor without inventing one.
+- Keep ION as referral activation because its profile explicitly says it uses a referral path rather than a typed coupon. A now-retired vendor had no documented offer at the time.
 - Show source-listed savings with checkout qualification. Current vendor acceptance is not independently verified.
 - Expose AXON profile and vendor actions as visible text below its artwork, including on mobile. Preserve original artwork links.
 - Add View Profile & Savings to all seven Trust Index rows without changing editorial scores, tiers, assessments, or rank order.
@@ -26,7 +26,7 @@ There is no central authoritative vendor registry. Homepage names, tiers, value 
 | ION Peptide | None published as a stable typed offer | 17% referral savings; confirm at checkout. | vendors/ion-peptide-discount.html | https://ionpeptide.com/?ref=mikeyb7189 |
 | SwissChems | SWISSMB | 10% referral savings when available. | vendors/swisschems-intelligence-brief.html | https://swisschems.is/ref/6720/ |
 | Petratide Science | mikeyb7189 | 10% referral savings when available. | vendors/petratide-science-intelligence-brief.html | https://petratidescience.com/?ref=mikeyb7189 |
-| Peptipura | None published as a stable typed offer | See profile for current vendor details. | vendors/peptipura-vendor-profile.html | https://peptipura.net |
+| Retired vendor | None published as a stable typed offer | Historical entry | Removed from current site | Removed |
 | Ramp Peptides | mikeyb7189 | 10% savings when available; confirm at checkout. | vendors/ramp-peptides-intelligence-brief-v2.html | https://ramppeptides.com/?ref=mikeyb7189 |
 | AXON | AXONMB | 20% code savings; confirm at checkout. | vendors/axon-peptide-intelligence-brief-v2.html | https://www.axonpeptide.com/?sca_ref=11311207.TWZhDavjKf |
 
@@ -37,7 +37,7 @@ Each existing profile link is preserved. The added AXON Trust Index action point
 | ION | Value rank 1, Tier 1 | Tier 1 / 8.8 | vendors/ion-peptide-discount.html: Tier 1, 8.8 |
 | SwissChems | Value rank 2, Tier 1 | Tier 1 / 9.3 | vendors/swisschems-vendor-profile.html: Tier 1, 9.3 |
 | Petratide Science | Value rank 3, Tier 2 | Petratide, Tier 1 / 8.2 | vendors/petratide-science-vendor-profile.html: Tier 2, 8.2; intelligence brief: Tier 1, 8.2 |
-| Peptipura | Value rank 4, Tier 2 | Tier 2 / 8.1 | vendors/peptipura-vendor-profile.html: Tier 2, 8.1 |
+| Retired vendor | Value rank 4, Tier 2 | Tier 2 / 8.1 | Historical evidence in Git history |
 | Ramp | Value rank 5, Tier 2 | Tier 2 / 7.6 | vendors/ramp-peptides-vendor-profile.html: Tier 2, 7.6 |
 | AXON | Separate featured strip; no value rank | Tier 1 / 8.6 | legacy axon-vendor-profile.html: Tier 1, 8.8; intelligence brief: Tier 1, 8.6 |
 
@@ -108,8 +108,7 @@ Browser preview connection failed. Visual and real-browser interaction checks at
 - vendors/axon.html
 - vendors/ion-peptide-discount.html
 - vendors/ion-peptide-intelligence-brief-v2.html
-- vendors/peptipura-intelligence-brief.html
-- vendors/peptipura-vendor-profile.html
+- Two retired vendor pages (historical; removed from the current site)
 - vendors/petratide-science-intelligence-brief.html
 - vendors/petratide-science-vendor-profile.html
 - vendors/ramp-peptides-intelligence-brief-v2.html

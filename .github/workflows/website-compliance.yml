@@ -16,3 +16,8 @@ jobs:
           python-version: '3.12'
       - run: python compliance/check.py
       - run: python compliance/check_links.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node scripts/validate-trust-index.cjs
+      - run: node scripts/test-affiliate-conversions.cjs

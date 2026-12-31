@@ -21,7 +21,6 @@
     "axon",
     "ramp",
     "swisschems",
-    "peptipura",
     "petratide"
   ];
 
@@ -141,7 +140,6 @@
       axon: ["axon", "axon-vendor-profile"],
       ramp: ["ramp", "ramp-peptides-vendor-profile"],
       swisschems: ["swisschems", "swisschems-vendor-profile"],
-      peptipura: ["peptipura", "peptipura-vendor-profile"],
       petratide: ["petratide", "petratide-science-vendor-profile"]
     };
 

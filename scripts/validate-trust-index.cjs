@@ -36,7 +36,6 @@ const INDEX_NAMES = {
   ion: 'ION Peptide',
   axon: 'AXON',
   petratide: 'Petratide Science',
-  peptipura: 'Peptipura',
   ramp: 'Ramp',
 };
 
@@ -82,6 +81,7 @@ function parseIndexRows(html) {
     const name = /<h2 class="vendor-name">([^<]+)<\/h2>/.exec(body);
     const tier = /<div class="tier-badge">(Tier \d)<\/div>/.exec(body);
     const score = /<div class="score">\s*([\d.]+)/.exec(body);
+    const rank = /<div class="rank">Rank #(\d+)<\/div>/.exec(body);
     const weights = {};
     const wRe = /data-code="(\w+)">[^<]*<span class="weight">([\d.]+)%<\/span>/g;
     let w;
@@ -91,6 +91,7 @@ function parseIndexRows(html) {
         rowClass: m[1],
         tier: tier ? tier[1] : null,
         score: score ? Number(score[1]) : null,
+        rank: rank ? Number(rank[1]) : null,
         weights,
       };
     }
@@ -135,7 +136,16 @@ function main() {
     warn('trust-index.html not found; skipping Trust Index cross-check.');
   }
 
-  for (const vendor of data.vendors || []) {
+  // Ensure published rows and authoritative records match, with consecutive ranks.
+  const vendors = data.vendors || [];
+  const ranks = vendors.map(v => v.rank?.trust_index).sort((a,b) => a-b);
+  if (ranks.some((r,i) => r !== i+1)) fail('Trust Index ranks must be consecutive.');
+  if (indexRows) {
+    const expected = vendors.map(v => INDEX_NAMES[v.id]).sort();
+    const actual = Object.keys(indexRows).sort();
+    if (JSON.stringify(expected) !== JSON.stringify(actual)) fail('Trust Index rows do not match the authoritative vendor registry.');
+  }
+  for (const vendor of vendors) {
     const label = `${vendor.display_name} (${vendor.id})`;
     const scores = vendor.category_scores || {};
 
@@ -195,6 +205,9 @@ function main() {
         warn(`${label}: no Trust Index row found for ` +
           `"${INDEX_NAMES[vendor.id]}".`);
       } else {
+        if (row.rank !== vendor.rank?.trust_index || vendor.rank?.brief !== vendor.rank?.trust_index) {
+          fail(`${label}: Trust Index/brief ranks do not agree with the authoritative registry.`);
+        }
         if (row.score != null && Math.abs(row.score - calc) > 1e-9) {
           fail(`${label}: Trust Index row score ${row.score} does not ` +
             `match recalculated total ${calcStr}.`);

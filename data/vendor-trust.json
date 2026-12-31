@@ -237,8 +237,8 @@
       },
       "tier_conflict": false,
       "rank": {
-        "trust_index": 5,
-        "brief": 5,
+        "trust_index": 4,
+        "brief": 4,
         "homepage": 3
       },
       "last_review_date": "June 2026",
@@ -248,60 +248,6 @@
         "trust-index.html",
         "vendors/petratide-science-vendor-profile.html"
       ]
-    },
-    {
-      "id": "peptipura",
-      "display_name": "Peptipura",
-      "category_scores": {
-        "coa": 8.5,
-        "third_party_testing": 8.0,
-        "batch_verification": 8.0,
-        "catalog_consistency": 8.0,
-        "consumer_accessibility": 8.8,
-        "fulfillment_support": 9.0,
-        "transparency": 8.5,
-        "operational_reliability": 8.2
-      },
-      "category_weights": {
-        "coa": 0.2,
-        "third_party_testing": 0.2,
-        "batch_verification": 0.15,
-        "catalog_consistency": 0.1,
-        "consumer_accessibility": 0.1,
-        "fulfillment_support": 0.1,
-        "transparency": 0.1,
-        "operational_reliability": 0.05
-      },
-      "calculated_total": 8.3,
-      "published_totals": {
-        "trust_index": 8.3,
-        "brief": 8.3,
-        "profiles": [
-          8.3
-        ]
-      },
-      "validation_status": "PASS",
-      "score_conflict": false,
-      "tier": {
-        "trust_index": "Tier 2",
-        "brief": "Tier 2",
-        "profile": "Tier 2",
-        "homepage": "Tier 2"
-      },
-      "tier_conflict": false,
-      "rank": {
-        "trust_index": 4,
-        "brief": 4,
-        "homepage": 4
-      },
-      "last_review_date": "June 2026",
-      "brief_revision": "1.0",
-      "evidence": [
-        "vendors/peptipura-intelligence-brief.html",
-        "trust-index.html",
-        "vendors/peptipura-vendor-profile.html"
-      ],
-      "tier_rationale": "Editorial Tier 2: smaller inventory, with excellent customer service, COA library, and transparency (Michael, 2026-11-13)."
     },
     {
       "id": "ramp",
@@ -344,9 +290,9 @@
       },
       "tier_conflict": false,
       "rank": {
-        "trust_index": 6,
-        "brief": 6,
-        "homepage": 5
+        "trust_index": 5,
+        "brief": 5,
+        "homepage": 4
       },
       "last_review_date": "June 2026",
       "brief_revision": "2.0",

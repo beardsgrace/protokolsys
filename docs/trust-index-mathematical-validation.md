@@ -1,6 +1,6 @@
 # PROTOKOL X — Vendor Trust Index Mathematical Validation
 
-**Date:** 2026-11-13
+**Date:** 2026-11-13 (historical audit; retired vendor name removed on 2026-12-31; original record preserved in Git history.)
 **Branch:** `phase1/affiliate-conversion-optimization` (Phase 1 affiliate conversion optimization)
 **Status:** Audit complete. No scores, rankings, or tiers changed. Editorial decisions below require approval before any correction is published.
 **Method:** Category scores were extracted from each vendor's intelligence brief matrix on `main`, weights were confirmed to sum to 100%, and totals were recomputed with exact integer math (round half-up to one decimal for display). No values were invented; missing data is labeled as missing.
@@ -33,14 +33,14 @@ The formula is implemented in `scripts/validate-trust-index.cjs` and the authori
 | ION Peptide | 8.8 | 9.1 | +0.3 | FAIL |
 | AXON | 8.6 (Index/brief) / 8.8 (profiles) | 9.0 | +0.4 / +0.2 | FAIL |
 | Petratide Science | 8.2 | 8.1 | −0.1 | FAIL |
-| Peptipura | 8.1 | 8.3 | +0.2 | FAIL |
+| Retired vendor | 8.1 | 8.3 | +0.2 | FAIL |
 | Ramp Peptides | 7.6 | 7.2 | −0.4 | FAIL |
 
 All seven vendors have complete category-level data in their intelligence briefs (eight categories each, weights summing to exactly 100%). Every brief renders its matrix twice with identical values in both copies (verified); the duplication is presentational, not a second assessment.
 
 At the time of the audit, the six vendors listed above had published totals that could not be reproduced from the briefs' own factor scores under the official formula.
 
-If recalculated scores became the published scores, the ranking order would change: ION 9.1 (#1), AXON 9.0 (#2), SwissChems 8.8 (#3), Peptipura 8.3 (#4), Petratide 8.1 (#5), Ramp 7.2 (#6). **No such change has been made.** See editorial decision #1.
+If recalculated scores became the published scores, the ranking order would change: ION 9.1 (#1), AXON 9.0 (#2), SwissChems 8.8 (#3), Retired vendor 8.3 (#4), Petratide 8.1 (#5), Ramp 7.2 (#6). **No such change has been made.** See editorial decision #1.
 
 ## 3. Mathematical errors found
 

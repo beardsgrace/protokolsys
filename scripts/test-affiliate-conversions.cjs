@@ -30,27 +30,25 @@ const flush=()=>new Promise(resolve=>setImmediate(resolve));
   for(const code of codes){
     const s=setup();s.button.dataset.pxCopy=code;s.clickButton();s.clickButton();await flush();
     assert.deepEqual(s.copied,[code]);assert.equal(s.status.textContent,'Code copied!');
-    assert.equal(s.events.length,1);assert.equal(s.events[0][1],'discount_copy');
-    assert.deepEqual(Object.keys(s.events[0][2]).sort(),['offer_type','page_type','placement','vendor']);
+    assert.equal(s.events.length,0,'analytics must remain paused pending privacy review');
     assert.equal(s.button.disabled,false);
   }
   for(const options of [{reject:true},{secure:false}]){
     const s=setup(options);s.clickButton();await flush();
-    assert.equal(s.events.length,1);assert.equal(s.cleaned(),true);
+    assert.equal(s.events.length,0);assert.equal(s.cleaned(),true);
   }
   const failed=setup({reject:true,fallback:false});failed.clickButton();await flush();
   assert.equal(failed.events.length,0);assert.match(failed.status.textContent,/Unable to copy/);
   const noGA=setup({ga:false});noGA.clickButton();await flush();assert.equal(noGA.status.textContent,'Code copied!');
-  for(const [href,vendor] of [['https://ionpeptide.com/?ref=mikeyb7189','ion'],['https://www.axonpeptide.com/?sca_ref=11311207.TWZhDavjKf','axon']]){
+  for(const href of ['https://ionpeptide.com/','https://www.axonpeptide.com/','https://swisschems.is/','https://petratidescience.com/','https://ramppeptides.com/']){
     const s=setup();s.clickLink({href,dataset:{},closest:()=>null});
-    assert.equal(s.events.length,1);assert.equal(s.events[0][1],'affiliate_click');assert.equal(s.events[0][2].vendor,vendor);
-    assert.ok(!JSON.stringify(s.events).includes('mikeyb7189'));assert.ok(!JSON.stringify(s.events).includes('sca_ref'));
+    assert.equal(s.events.length,0,'outbound clicks must not send analytics during the privacy pause');
   }
   for(const event of ['trust_to_profile','article_to_trust']){
     const s=setup();s.clickLink({href:'https://www.protokolx.com/trust-index.html',dataset:{pxEvent:event},closest:()=>s.context});
-    assert.equal(s.events.length,1);assert.equal(s.events[0][1],event);
+    assert.equal(s.events.length,0);
   }
   const documentation=setup();documentation.clickLink({href:'https://www.axonverified.com',dataset:{},closest:()=>null});
   assert.equal(documentation.events.length,0);
-  console.log(`PASS: all ${codes.length} copy controls, success/failure/fallback, focus cleanup, rapid click guard, repeated initialization, four event types, vendor matching, payload privacy, absent GA, documentation exclusion.`);
+  console.log(`PASS: all ${codes.length} copy controls, success/failure/fallback, focus cleanup, rapid click guard, repeated initialization, no analytics emitted while privacy review is pending, outbound and internal clicks, absent GA.`);
 })().catch(error=>{console.error(error);process.exitCode=1;});
