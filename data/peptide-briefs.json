@@ -1,15 +1,29 @@
 {
-  "updatedAt": "2026-10-11T18:05:26.830Z",
-  "updatedLabel": "Updated Oct 11, 2026",
+  "updatedAt": "2027-01-01T20:52:30.119Z",
+  "updatedLabel": "Updated Jan 1, 2027",
   "source": "PubMed",
   "query": "peptide[Title] OR peptides[Title] OR GLP-1[Title] OR tirzepatide[Title] OR retatrutide[Title] OR semaglutide[Title]",
   "items": [
     {
-      "pmid": "42822007",
-      "title": "A novel oncolytic peptide synergizing with immunotherapy",
-      "source": "Oncoimmunology",
-      "date": "2026 Dec 31",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42822007/"
+      "pmid": "43014326",
+      "title": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial",
+      "source": "Lancet (London, England)",
+      "date": "2027 Dec 19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43014326/"
+    },
+    {
+      "pmid": "43225582",
+      "title": "Glucagon-like peptide-1 (GLP-1) receptor agonist use and acute substance use disorder events in the National Institutes of Health All of Us Research Program cohort",
+      "source": "Addictive behaviors reports",
+      "date": "2027 Jun",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225582/"
+    },
+    {
+      "pmid": "43207882",
+      "title": "The evolution of obesity treatment: a comparative analysis of landmark literature on GLP-1 receptor agonists and metabolic bariatric surgery",
+      "source": "Journal of diabetes and metabolic disorders",
+      "date": "2027 Jun",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207882/"
     }
   ]
 }
